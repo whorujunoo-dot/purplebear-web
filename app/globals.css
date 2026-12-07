@@ -1,0 +1,65 @@
+@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+
+  /* 색상: 따뜻한 오프화이트 바탕 + 거의 검정 글자 + 보라 단일 강조색 */
+  --color-paper: #f7f6f3;
+  --color-paper-2: #efede8;
+  --color-ink: #17161a;
+  --color-ink-2: #4a4851;
+  --color-ink-3: #8a8792;
+  --color-line: #e2dfd8;
+  --color-plum: #5b2bd6;
+  --color-plum-dark: #3f1a9e;
+  --color-plum-soft: #ece6ff;
+  --color-night: #141218;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-marquee: marquee 40s linear infinite;
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-feature-settings: "ss06";
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--color-plum); color: white; }
+
+/* 스크롤 등장 효과 */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.9s var(--ease-out-expo), transform 0.9s var(--ease-out-expo);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .animate-marquee { animation: none !important; }
+}
+
+/* 칼럼 본문 */
+.prose-pb { font-size: 1.0625rem; line-height: 1.85; color: var(--color-ink-2); }
+.prose-pb h2 { font-size: 1.5rem; line-height: 1.4; font-weight: 700; color: var(--color-ink); margin: 2.75rem 0 1rem; letter-spacing: -0.02em; }
+.prose-pb h3 { font-size: 1.2rem; font-weight: 700; color: var(--color-ink); margin: 2rem 0 0.75rem; }
+.prose-pb p { margin: 0 0 1.25rem; }
+.prose-pb ul, .prose-pb ol { margin: 0 0 1.25rem 1.25rem; }
+.prose-pb ul { list-style: disc; } .prose-pb ol { list-style: decimal; }
+.prose-pb li { margin: 0.35rem 0; }
+.prose-pb a { color: var(--color-plum); text-decoration: underline; text-underline-offset: 3px; }
+.prose-pb strong { color: var(--color-ink); font-weight: 700; }
+.prose-pb blockquote { border-left: 3px solid var(--color-plum); padding: 0.25rem 0 0.25rem 1.25rem; margin: 1.5rem 0; color: var(--color-ink); }
