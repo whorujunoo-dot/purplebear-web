@@ -49,7 +49,7 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
       <Container className="max-w-[760px]">
         <Link href="/ko/columns/" className="text-sm font-semibold text-ink-3 hover:text-plum">← 칼럼 목록</Link>
         <p className="mt-8 text-sm font-semibold text-plum">{c.category}</p>
-        <h1 className="mt-3 text-[clamp(2rem,5vw,3.2rem)] font-black leading-[1.15] tracking-[-0.045em]">{c.title}</h1>
+        <h1 className="mt-3 text-[clamp(2rem,5vw,3.2rem)] font-bold leading-[1.2]">{c.title}</h1>
         <p className="mt-5 text-lg leading-relaxed text-ink-2">{c.description}</p>
         <p className="mt-6 border-b-2 border-ink pb-8 text-sm text-ink-3">
           {site.name} · <time dateTime={c.date}>{c.date}</time>

@@ -28,8 +28,8 @@ export default function AboutPage() {
         <Container className="grid gap-5 md:grid-cols-3">
           {principles.map((p, i) => (
             <Reveal key={p.t} delay={i * 100} className="rounded-3xl border-2 border-ink bg-white p-8">
-              <p className="text-2xl font-bold tracking-[-0.02em]">{p.t}</p>
-              <p className="mt-3 leading-relaxed text-ink-2">{p.d}</p>
+              <p className="text-[20px] font-bold leading-[1.35] tracking-[-0.02em] md:text-[24px]">{p.t}</p>
+              <p className="mt-3 text-[16px] leading-[1.75] text-ink-2">{p.d}</p>
             </Reveal>
           ))}
         </Container>
@@ -52,7 +52,7 @@ export default function AboutPage() {
       </section>
       <section className="py-20 text-center md:py-28">
         <Container>
-          <p className="text-[clamp(1.8rem,4vw,3rem)] font-black tracking-[-0.045em]">대만 진출, 첫걸음을 함께하겠습니다.</p>
+          <p className="font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">대만 진출, 첫걸음을 함께하겠습니다.</p>
           <Link href="/ko/contact/" className="mt-8 inline-flex rounded-full border-2 border-ink bg-plum px-7 py-4 font-bold text-white hover:bg-plum-dark">
             무료로 신청하기 →
           </Link>

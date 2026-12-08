@@ -35,7 +35,7 @@ export default function ColumnList({ items }: { items: Item[] }) {
               <Link href={`/ko/columns/${c.slug}/`} className="group grid gap-3 py-8 md:grid-cols-[170px_1fr_auto] md:items-baseline md:gap-10 md:py-10">
                 <span className="text-sm font-black text-plum">{c.category}</span>
                 <span>
-                  <span className="block text-2xl font-black leading-snug tracking-[-0.035em] transition-colors group-hover:text-plum md:text-3xl">{c.title}</span>
+                  <span className="block text-[22px] font-bold leading-[1.35] tracking-[-0.02em] transition-colors group-hover:text-plum md:text-[28px]">{c.title}</span>
                   <span className="mt-3 block max-w-2xl leading-relaxed text-ink-2">{c.description}</span>
                 </span>
                 <time className="text-sm font-bold text-ink-3" dateTime={c.date}>{c.date}</time>
