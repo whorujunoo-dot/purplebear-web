@@ -10,6 +10,7 @@
 | 후기 추가 | `lib/reviews.ts` |
 | 인스타그램·스레드 주소 | `lib/site.ts` |
 | 문의 → 구글 시트 연결 | `docs/google-sheet-setup.md` |
+| 중국어 문구 수정(검수 필수) | `docs/zh-review/README.md` |
 
 ## 로컬 실행
 ```bash

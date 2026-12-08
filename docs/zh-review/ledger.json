@@ -1,0 +1,164 @@
+{
+  "files": {
+    "app/layout.tsx": {
+      "hash": "067e729677e73b80",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/not-found.tsx": {
+      "hash": "d0c7dfe4510f4565",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/page.tsx": {
+      "hash": "77aee0092c495859",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/about/page.tsx": {
+      "hash": "988d12b6747804b5",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/apply/page.tsx": {
+      "hash": "7458c1c60ee4df92",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/faq/page.tsx": {
+      "hash": "e8550c9eeceaa234",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/layout.tsx": {
+      "hash": "8d04965042c6e900",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/page.tsx": {
+      "hash": "4bd7e8a709028970",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/reviews/page.tsx": {
+      "hash": "eecf1c2a5446e433",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/Footer.tsx": {
+      "hash": "fe2c27e14f6b5cb4",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/HeroVisual.tsx": {
+      "hash": "0440bd6b1dbfad4a",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/InfluencerForm.tsx": {
+      "hash": "b0b68deff312cb35",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/LangHint.tsx": {
+      "hash": "b209c1941e4ebd14",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "lib/i18n.ts": {
+      "hash": "33b71b1c273ae450",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "lib/twContent.ts": {
+      "hash": "bfff5fdde33fdc77",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "public/llms.txt": {
+      "hash": "cd93bc97c23fafe3",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    }
+  }
+}

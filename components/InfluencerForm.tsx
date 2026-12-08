@@ -3,7 +3,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { site } from "@/lib/site";
 
 const followers = ["1千以下", "1千–1萬", "1萬–5萬", "5萬–10萬", "10萬以上"];
-const fields = ["美妝保養", "美食", "居家生活", "時尚穿搭", "母嬰寵物", "其他"];
+const fields = ["美妝保養", "美食", "居家生活", "時尚穿搭", "親子育兒", "寵物", "其他"];
 
 type Status = "idle" | "sending" | "done" | "error";
 
@@ -76,7 +76,7 @@ export default function InfluencerForm() {
         <p className="font-title mt-4 text-[clamp(1.6rem,3.4vw,2.4rem)] font-black leading-[1.4]">
           謝謝你的報名！
           <br />
-          我們確認後會盡快與你聯繫。
+          配對成功時，我們會用 Email 或 LINE 通知你。
         </p>
       </div>
     );
@@ -91,7 +91,7 @@ export default function InfluencerForm() {
         <Field label="Email" required>
           <input name="email" required type="email" autoComplete="email" className={inputCls} placeholder="name@example.com" />
         </Field>
-        <Field label="Instagram 帳號" required hint="沒有 Instagram 的話，請填 Threads 帳號">
+        <Field label="Instagram 帳號" required hint="沒有 Instagram 的話，這一欄請填 Threads 帳號">
           <input name="instagram" required className={inputCls} placeholder="@your_account" />
         </Field>
         <Field label="Threads 帳號">
@@ -134,14 +134,17 @@ export default function InfluencerForm() {
       <div className="rounded-2xl border-2 border-ink bg-paper-2 p-5 text-sm leading-relaxed text-ink-2">
         <p className="font-bold text-ink">個人資料蒐集說明</p>
         <ul className="mt-2 space-y-1">
-          <li>蒐集項目：名字或暱稱、Email、社群帳號、LINE ID、粉絲人數、分享領域、留言</li>
+          <li>蒐集者：Purple Bear Corporation</li>
+          <li>蒐集項目：名字或暱稱、Email、社群帳號、LINE ID、粉絲人數、分享領域、留言，以及你從哪個網頁連到報名表（來源網址）</li>
           <li>使用目的：創作者合作的審核、配對與聯繫</li>
           <li>保存期間：合作結束後一年，期滿即刪除</li>
+          <li>存放方式：資料存放於 Google 雲端試算表</li>
+          <li>你的權利：你可以隨時來信要求查詢或閱覽、取得複本、補充或更正、停止蒐集處理利用，或刪除你的資料</li>
         </ul>
         <p className="mt-2">你可以不同意，但將無法完成報名。</p>
         <label className="mt-4 flex cursor-pointer items-start gap-3 text-[15px] text-ink">
           <input type="checkbox" name="consent" value="同意" required className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-plum)]" />
-          我同意上述個人資料的蒐集與使用。 <span className="text-red">*</span>
+          我同意上述個人資料的蒐集、處理及利用。 <span className="text-red">*</span>
         </label>
       </div>
 

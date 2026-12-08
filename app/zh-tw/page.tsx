@@ -84,7 +84,7 @@ export default function TwHome() {
           <div className="md:sticky md:top-32 md:self-start">
             <Reveal>
               <Eyebrow>合作流程</Eyebrow>
-              <H2 className="mt-4">報名到發文，五個步驟。</H2>
+              <H2 className="mt-4">從報名到完成合作，五個步驟。</H2>
               <p className="mt-5 max-w-sm leading-relaxed text-ink-2">發文次數與形式會在配對時先說明清楚，同意後才開始。</p>
               <Link href="/zh-tw/apply/" className="mt-8 inline-flex items-center gap-2 rounded-full border-2 border-ink bg-plum px-7 py-4 font-bold text-white hover:bg-plum-dark">
                 立即報名 <span aria-hidden>→</span>
@@ -100,7 +100,7 @@ export default function TwHome() {
           <Reveal>
             <Eyebrow>常見問題</Eyebrow>
             <H2 className="mt-4">報名前想知道的事</H2>
-            <Link href="/zh-tw/faq/" className="mt-5 inline-block font-bold hover:text-plum">看全部問題 →</Link>
+            <Link href="/zh-tw/faq/" className="mt-5 inline-block font-bold hover:text-plum">查看所有問題 →</Link>
           </Reveal>
           <Reveal delay={100}>
             <FaqList items={twFaqs.slice(0, 4)} />
@@ -112,7 +112,7 @@ export default function TwHome() {
         <Container>
           <Reveal>
             <H2 className="mx-auto max-w-3xl">下一個分享韓國好物的，就是你。</H2>
-            <p className="mx-auto mt-5 max-w-md leading-relaxed text-white/80">填寫報名表只要一分鐘，我們會盡快與你聯繫。</p>
+            <p className="mx-auto mt-5 max-w-md leading-relaxed text-white/80">填寫報名表只要幾分鐘。有適合你的合作時，我們會主動聯繫你。</p>
             <Link href="/zh-tw/apply/" className="mt-9 inline-flex items-center gap-2 rounded-full border-2 border-ink bg-sun px-8 py-4 font-bold text-ink transition-transform hover:-translate-y-0.5">
               立即報名 <span aria-hidden>→</span>
             </Link>
