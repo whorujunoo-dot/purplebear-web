@@ -1,7 +1,7 @@
-// 사이트 전역 설정. 도메인이 생기면 SITE_URL만 바꾸면 됩니다.
+// 사이트 전역 설정. 주소는 자체 도메인 purplebearcorp.com (12/8 구매, Cloudflare).
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export const SITE_URL =
-  (process.env.NEXT_PUBLIC_SITE_URL || "https://whorujunoo-dot.github.io") + BASE_PATH;
+  (process.env.NEXT_PUBLIC_SITE_URL || "https://purplebearcorp.com") + BASE_PATH;
 
 export const site = {
   name: "퍼플베어 코퍼레이션",
