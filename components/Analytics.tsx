@@ -9,7 +9,8 @@ export default function Analytics() {
       <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
       <script
         dangerouslySetInnerHTML={{
-          __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`,
+          // 운영자 방문 제외: 주소 끝에 ?internal=1 을 붙여 한 번 열면 그 브라우저는 집계에서 빠집니다(?internal=0 으로 해제).
+          __html: `(function(){try{var q=new URLSearchParams(location.search).get('internal');if(q==='1')localStorage.setItem('pb_internal','1');if(q==='0')localStorage.removeItem('pb_internal');if(localStorage.getItem('pb_internal')==='1')window['ga-disable-${GA_ID}']=true;}catch(e){}})();window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`,
         }}
       />
     </>

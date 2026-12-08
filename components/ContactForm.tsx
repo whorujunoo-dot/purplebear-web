@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { site } from "@/lib/site";
+import { trackLead } from "@/lib/track";
 
 const categories = ["화장품·뷰티", "식품·건강식품", "생활용품", "패션·잡화", "유아·반려동물", "기타"];
 const taiwanStatus = ["대만에서 이미 판매 중", "대만 판매 준비 중", "아직 계획 없음"];
@@ -54,6 +55,7 @@ export default function ContactForm() {
       // 구글 Apps Script는 다른 주소로 응답을 넘기기 때문에 no-cors로 보냅니다.
       await fetch(site.sheetEndpoint, { method: "POST", mode: "no-cors", body });
       setStatus("done");
+      trackLead("brand");
       form.reset();
     } catch {
       setStatus("error");
