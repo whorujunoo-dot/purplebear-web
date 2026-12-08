@@ -73,7 +73,7 @@ export default function InfluencerForm() {
     return (
       <div className="rounded-[2rem] border-2 border-ink bg-plum px-7 py-14 text-white md:px-12 md:py-20" role="status">
         <p className="text-sm font-bold text-white/70">報名完成</p>
-        <p className="font-title mt-4 text-[clamp(1.6rem,3.4vw,2.4rem)] font-black leading-[1.4]">
+        <p className="mt-4 font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">
           謝謝你的報名！
           <br />
           我們確認後會盡快與你聯繫。

@@ -28,7 +28,7 @@ export default function KoHome() {
         <Container className="grid items-center gap-12 pb-16 pt-12 md:grid-cols-[1.3fr_1fr] md:gap-10 md:pb-24 md:pt-20">
           <div>
             <Reveal>
-              <p className="inline-flex items-center gap-2 rounded-full border-2 border-white px-3.5 py-1.5 text-[13px] font-bold">
+              <p className="inline-flex items-center gap-2 rounded-full border-2 border-white px-3.5 py-1.5 text-[14px] font-bold">
                 <span className="relative flex h-2 w-2">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sun opacity-75" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-sun" />
@@ -37,7 +37,7 @@ export default function KoHome() {
               </p>
             </Reveal>
             <Reveal delay={80}>
-              <h1 className="mt-6 text-[clamp(2.75rem,8vw,6.2rem)] font-black leading-[1] tracking-[-0.06em]">
+              <h1 className="mt-7 text-[clamp(2.6rem,6.4vw,5rem)] font-bold leading-[1.12]">
                 대만에서
                 <br />
                 팔리고 싶다면,
@@ -46,7 +46,7 @@ export default function KoHome() {
               </h1>
             </Reveal>
             <Reveal delay={160}>
-              <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/80 md:text-xl">
+              <p className="mt-7 max-w-[34rem] text-[17px] leading-[1.75] text-white/80 md:text-[19px]">
                 퍼플베어는 대만 현지 인플루언서를 직접 모집하고 관리해, 한국 브랜드의 제품을 체험하고 대만 소비자에게 소개하게 합니다.{" "}
                 <strong className="font-bold text-white">이번 모집은 비용 없이 참여할 수 있습니다.</strong>
               </p>
@@ -78,8 +78,8 @@ export default function KoHome() {
               { k: "5단계", v: "신청부터 결과 보고까지" },
             ].map((s, i) => (
               <Reveal key={s.v} delay={i * 100} className={`p-7 md:p-10 ${i < 2 ? "border-b-2 border-ink sm:border-b-0 sm:border-r-2" : ""}`}>
-                <p className="text-5xl font-black tracking-[-0.05em] md:text-6xl">{s.k}</p>
-                <p className="mt-2 font-bold text-ink-2">{s.v}</p>
+                <p className="text-[44px] font-bold leading-none tracking-[-0.04em] md:text-[56px]">{s.k}</p>
+                <p className="mt-3 text-[15px] font-bold text-ink-2">{s.v}</p>
               </Reveal>
             ))}
           </div>
@@ -97,8 +97,8 @@ export default function KoHome() {
             {painPoints.map((p, i) => (
               <Reveal key={p.title} delay={i * 100} className="rounded-3xl border-2 border-ink bg-white p-7 transition-transform hover:-translate-y-1 md:p-8">
                 <span className="inline-block rounded-full bg-ink px-3 py-1 text-xs font-bold text-white">고민 {i + 1}</span>
-                <h3 className="mt-4 text-xl font-black leading-snug tracking-[-0.03em]">{p.title}</h3>
-                <p className="mt-3 leading-relaxed text-ink-2">{p.desc}</p>
+                <h3 className="mt-4 text-[20px] font-bold leading-[1.35] tracking-[-0.02em] md:text-[24px]">{p.title}</h3>
+                <p className="mt-3 text-[16px] leading-[1.75] text-ink-2">{p.desc}</p>
               </Reveal>
             ))}
           </div>
@@ -116,7 +116,7 @@ export default function KoHome() {
             {services.map((s, i) => (
               <Reveal key={s.no} delay={i * 80} className="grid gap-3 border-t-2 border-white/30 py-7 md:grid-cols-[120px_1fr_1.3fr] md:items-baseline md:gap-8 md:py-9">
                 <span className="font-title text-[40px] font-bold leading-none text-sun md:text-[56px]">{s.no}</span>
-                <h3 className="!font-sans text-[20px] font-bold leading-[1.35] !tracking-[-0.02em] md:text-[26px]">{s.title}</h3>
+                <h3 className="text-[20px] font-bold leading-[1.35] tracking-[-0.02em] md:text-[24px]">{s.title}</h3>
                 <p className="text-[16px] leading-[1.75] text-white/70 md:text-[17px]">{s.desc}</p>
               </Reveal>
             ))}
@@ -125,13 +125,13 @@ export default function KoHome() {
       </section>
 
       {/* 진행 과정 */}
-      <section id="process" className="scroll-mt-20 py-20 md:py-28">
+      <section id="process" className="scroll-mt-24 py-20 md:py-28">
         <Container className="grid gap-12 md:grid-cols-[1fr_1.2fr] md:gap-16">
           <div className="md:sticky md:top-32 md:self-start">
             <Reveal>
               <Eyebrow>진행 과정</Eyebrow>
               <H2 className="mt-4">신청만 하면, 나머지는 저희가.</H2>
-              <p className="mt-5 max-w-sm leading-relaxed text-ink-2">
+              <p className="mt-5 max-w-sm text-[16px] leading-[1.75] text-ink-2 md:text-[17px]">
                 브랜드가 준비할 것은 체험용 제품과 제품 소개 자료뿐입니다. 발송 방법은 상담 때 함께 정합니다.
               </p>
               <Link href="/ko/contact/" className={`${btnPlum} mt-8`}>무료로 신청하기 <span aria-hidden>→</span></Link>
@@ -145,11 +145,11 @@ export default function KoHome() {
       <section className="border-y-2 border-ink bg-plum-soft py-16 md:py-24">
         <Container>
           <Reveal>
-            <p className="text-sm font-black">왜 무료인가요?</p>
-            <p className="mt-5 max-w-4xl text-[clamp(1.6rem,3.6vw,2.8rem)] font-black leading-[1.25] tracking-[-0.04em]">
+            <p className="text-[14px] font-bold tracking-[0.04em]">왜 무료인가요?</p>
+            <p className="mt-5 max-w-4xl font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">
               퍼플베어는 이제 막 출발한 에이전시입니다. 함께하는 브랜드와 실제 사례를 만들기 위해, 이번 모집은 비용을 받지 않습니다.
             </p>
-            <p className="mt-6 max-w-2xl font-medium leading-relaxed text-ink-2">결과를 사례로 소개할 때는 반드시 브랜드의 동의를 먼저 받습니다.</p>
+            <p className="mt-6 max-w-2xl text-[16px] leading-[1.75] text-ink-2">결과를 사례로 소개할 때는 반드시 브랜드의 동의를 먼저 받습니다.</p>
           </Reveal>
         </Container>
       </section>
@@ -170,7 +170,7 @@ export default function KoHome() {
                 <Reveal key={c.slug} delay={i * 100}>
                   <Link href={`/ko/columns/${c.slug}/`} className="group block h-full rounded-3xl border-2 border-ink p-7 transition-transform hover:-translate-y-1">
                     <span className="inline-block rounded-full bg-plum-soft px-3 py-1 text-xs font-bold text-plum">{c.category}</span>
-                    <h3 className="mt-4 text-xl font-black leading-snug tracking-[-0.03em] group-hover:text-plum">{c.title}</h3>
+                    <h3 className="mt-4 text-[20px] font-bold leading-[1.35] tracking-[-0.02em] md:text-[24px] group-hover:text-plum">{c.title}</h3>
                     <p className="mt-3 line-clamp-3 leading-relaxed text-ink-2">{c.description}</p>
                     <p className="mt-6 text-sm font-bold text-ink-3">{c.date}</p>
                   </Link>

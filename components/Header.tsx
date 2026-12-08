@@ -20,9 +20,9 @@ export default function Header({ locale }: { locale: Locale }) {
 
   return (
     <header className="sticky top-0 z-50 border-b-2 border-ink bg-paper">
-      <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-5 md:h-[72px] md:px-8">
+      <div className="mx-auto flex h-[72px] max-w-[1200px] items-center justify-between px-5 md:h-[88px] md:px-8">
         <Link href={`${t.base}/`} aria-label={`${t.brand} ${t.home}`}>
-          <Logo className="h-8 w-auto md:h-9" />
+          <Logo className="h-11 w-auto md:h-14" />
         </Link>
 
         <nav aria-label="main" className="hidden items-center gap-1 md:flex">
@@ -30,21 +30,21 @@ export default function Header({ locale }: { locale: Locale }) {
             <Link
               key={n.href}
               href={n.href}
-              className={`px-3.5 py-2 text-[15px] font-bold transition-colors hover:text-plum ${isActive(n.href) ? "underline decoration-2 underline-offset-8" : ""}`}
+              className={`px-3.5 py-2 text-[16px] font-bold transition-colors hover:text-plum ${isActive(n.href) ? "underline decoration-2 underline-offset-8" : ""}`}
             >
               {n.label}
             </Link>
           ))}
-          <Link href={t.switchTo.href} className="ml-2 rounded-full border-2 border-ink px-3 py-1.5 text-[13px] font-bold hover:bg-ink hover:text-white" lang={locale === "ko" ? "zh-Hant-TW" : "ko"}>
+          <Link href={t.switchTo.href} className="ml-2 rounded-full border-2 border-ink px-3 py-1.5 text-[14px] font-bold hover:bg-ink hover:text-white" lang={locale === "ko" ? "zh-Hant-TW" : "ko"}>
             {t.switchTo.label}
           </Link>
-          <Link href={t.cta.href} className={`ml-3 rounded-full border-2 border-ink px-5 py-2 text-[15px] font-bold transition-transform hover:-translate-y-0.5 ${accentBg}`}>
+          <Link href={t.cta.href} className={`ml-3 rounded-full border-2 border-ink px-6 py-2.5 text-[16px] font-bold transition-transform hover:-translate-y-0.5 ${accentBg}`}>
             {t.cta.label}
           </Link>
         </nav>
 
         <div className="flex items-center gap-2 md:hidden">
-          <Link href={t.switchTo.href} className="rounded-full border-2 border-ink px-2.5 py-1 text-[12px] font-bold">
+          <Link href={t.switchTo.href} className="rounded-full border-2 border-ink px-2.5 py-1 text-[13px] font-bold">
             {t.switchTo.label}
           </Link>
           <button
@@ -65,7 +65,7 @@ export default function Header({ locale }: { locale: Locale }) {
         id="mobile-menu"
         className={`overflow-hidden bg-paper transition-[max-height,opacity] duration-500 ease-[var(--ease-out-expo)] md:hidden ${open ? "max-h-[100svh] opacity-100" : "max-h-0 opacity-0"}`}
       >
-        <nav aria-label="mobile" className="flex h-[calc(100svh-66px)] flex-col px-5 pb-8 pt-2">
+        <nav aria-label="mobile" className="flex h-[calc(100svh-74px)] flex-col px-5 pb-8 pt-2">
           <Link href={`${t.base}/`} className="border-b-2 border-ink py-4 text-3xl font-black tracking-[-0.03em]">{t.home}</Link>
           {t.nav.map((n) => (
             <Link key={n.href} href={n.href} className="border-b-2 border-ink py-4 text-3xl font-black tracking-[-0.03em]">

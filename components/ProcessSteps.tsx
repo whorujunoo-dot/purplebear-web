@@ -11,7 +11,7 @@ export default function ProcessSteps({ steps }: { steps: Step[] }) {
             {s.no}
           </span>
           <div className="pt-1.5 md:pt-2.5">
-            <h3 className="!font-sans text-[20px] font-bold leading-[1.35] !tracking-[-0.02em] md:text-[22px]">{s.title}</h3>
+            <h3 className="text-[20px] font-bold leading-[1.35] tracking-[-0.02em] md:text-[24px]">{s.title}</h3>
             <p className="mt-2 max-w-md text-[16px] leading-[1.75] text-ink-2">{s.desc}</p>
           </div>
         </li>

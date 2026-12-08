@@ -63,7 +63,7 @@ export default function ContactForm() {
     return (
       <div className="rounded-[2rem] border-2 border-ink bg-plum px-7 py-14 text-white md:px-12 md:py-20" role="status">
         <p className="text-sm font-semibold text-white/70">신청 완료</p>
-        <p className="mt-4 text-[clamp(1.6rem,3.4vw,2.4rem)] font-bold leading-[1.3] tracking-[-0.03em]">
+        <p className="mt-4 font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">
           신청해 주셔서 감사합니다.
           <br />
           확인 후 남겨 주신 연락처로 연락드리겠습니다.

@@ -20,12 +20,12 @@ export default function TwHome() {
         <Container className="grid items-end gap-10 pb-16 pt-12 md:grid-cols-[1.4fr_1fr] md:pb-24 md:pt-20">
           <div>
             <Reveal>
-              <p className="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-paper-2 px-3.5 py-1.5 text-[13px] font-bold">
+              <p className="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-paper-2 px-3.5 py-1.5 text-[14px] font-bold">
                 <span className="h-2 w-2 rounded-full bg-red" /> 第一批創作者招募中
               </p>
             </Reveal>
             <Reveal delay={80}>
-              <h1 className="mt-6 text-[clamp(2.9rem,8vw,6.4rem)] font-black leading-[1.08]">
+              <h1 className="mt-7 text-[clamp(2.6rem,6.4vw,5rem)] font-bold leading-[1.18]">
                 韓國好物，
                 <br />
                 先用先分享。
@@ -71,7 +71,7 @@ export default function TwHome() {
             {twBenefits.map((b, i) => (
               <Reveal key={b.title} delay={i * 80} className="grid gap-3 border-t-2 border-ink py-7 md:grid-cols-[120px_1fr_1.3fr] md:items-baseline md:gap-8 md:py-9">
                 <span className="font-title text-[40px] font-bold leading-none text-plum md:text-[56px]">0{i + 1}</span>
-                <h3 className="!font-sans text-[20px] font-bold leading-[1.4] md:text-[26px]">{b.title}</h3>
+                <h3 className="text-[20px] font-bold leading-[1.4] md:text-[24px]">{b.title}</h3>
                 <p className="text-[16px] leading-[1.75] text-ink-2 md:text-[17px]">{b.desc}</p>
               </Reveal>
             ))}
@@ -79,13 +79,13 @@ export default function TwHome() {
         </Container>
       </section>
 
-      <section id="process" className="scroll-mt-20 border-y-2 border-ink bg-paper-2 py-20 md:py-28">
+      <section id="process" className="scroll-mt-24 border-y-2 border-ink bg-paper-2 py-20 md:py-28">
         <Container className="grid gap-12 md:grid-cols-[1fr_1.2fr] md:gap-16">
           <div className="md:sticky md:top-32 md:self-start">
             <Reveal>
               <Eyebrow>合作流程</Eyebrow>
               <H2 className="mt-4">報名到發文，五個步驟。</H2>
-              <p className="mt-5 max-w-sm leading-relaxed text-ink-2">發文次數與形式會在配對時先說明清楚，同意後才開始。</p>
+              <p className="mt-5 max-w-sm text-[16px] leading-[1.75] text-ink-2 md:text-[17px]">發文次數與形式會在配對時先說明清楚，同意後才開始。</p>
               <Link href="/zh-tw/apply/" className="mt-8 inline-flex items-center gap-2 rounded-full border-2 border-ink bg-plum px-7 py-4 font-bold text-white hover:bg-plum-dark">
                 立即報名 <span aria-hidden>→</span>
               </Link>
