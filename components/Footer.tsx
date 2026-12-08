@@ -32,7 +32,8 @@ export default function Footer({ locale }: { locale: Locale }) {
         <Logo variant="horizontal-white" className="h-auto w-full" />
       </div>
       <div className="mx-auto mt-10 max-w-[1200px] border-t border-white/15 px-5 pt-6 text-[13px] md:px-8">
-        © {new Date().getFullYear()} Purple Bear Corporation · {site.name}
+        © {new Date().getFullYear()} Purple Bear Corporation · {site.name} ·{" "}
+        <Link href={t.privacy.href} className="font-bold text-white/90 underline underline-offset-4 hover:text-white">{t.privacy.label}</Link>
       </div>
     </footer>
   );

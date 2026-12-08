@@ -24,7 +24,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run build
+      # 빌드 때 받는 구글 글꼴을 저장해 두고 다음 배포에 재사용합니다(글꼴 서버 일시 오류 대비).
+      - uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: nextjs-${{ hashFiles('package-lock.json') }}-${{ hashFiles('lib/fonts.ts') }}
+          restore-keys: nextjs-${{ hashFiles('package-lock.json') }}-
+      # 글꼴 서버가 잠깐 오류를 내면 30초 뒤 한 번 더 시도합니다.
+      - run: npm run build || (echo "빌드 재시도" && sleep 30 && npm run build)
         env:
           # 자체 도메인(purplebearcorp.com) 최상위에서 서비스하므로 하위 경로(basePath)는 쓰지 않습니다.
           NEXT_PUBLIC_SITE_URL: https://purplebearcorp.com

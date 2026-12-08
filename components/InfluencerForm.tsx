@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { site } from "@/lib/site";
 
@@ -138,7 +139,7 @@ export default function InfluencerForm() {
           <li>使用目的：創作者合作的審核、配對與聯繫</li>
           <li>保存期間：合作結束後一年，期滿即刪除</li>
         </ul>
-        <p className="mt-2">你可以不同意，但將無法完成報名。</p>
+        <p className="mt-2">你可以不同意，但將無法完成報名。詳細內容請見<Link href="/zh-tw/privacy/" className="underline underline-offset-4">隱私權政策</Link>。</p>
         <label className="mt-4 flex cursor-pointer items-start gap-3 text-[15px] text-ink">
           <input type="checkbox" name="consent" value="同意" required className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-plum)]" />
           我同意上述個人資料的蒐集與使用。 <span className="text-red">*</span>

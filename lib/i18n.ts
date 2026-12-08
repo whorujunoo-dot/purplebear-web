@@ -19,6 +19,7 @@ export const dict = {
     home: "홈",
     footerDesc: "대만 현지 인플루언서와 함께 한국 브랜드를 대만 소비자에게 소개하는 마케팅 에이전시입니다.",
     footerLinks: "바로가기",
+    privacy: { href: "/ko/privacy/", label: "개인정보 처리방침" },
     accent: "plum",
   },
   "zh-tw": {
@@ -37,6 +38,7 @@ export const dict = {
     home: "首頁",
     footerDesc: "Purple Bear 連結韓國品牌與台灣創作者，讓更多人認識好用的韓國產品。",
     footerLinks: "網站導覽",
+    privacy: { href: "/zh-tw/privacy/", label: "隱私權政策" },
     accent: "sun",
   },
 } as const;
