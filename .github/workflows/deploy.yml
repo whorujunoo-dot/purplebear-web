@@ -26,8 +26,13 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+          # 자체 도메인(purplebearcorp.com) 최상위에서 서비스하므로 하위 경로(basePath)는 쓰지 않습니다.
+          NEXT_PUBLIC_SITE_URL: https://purplebearcorp.com
           NEXT_PUBLIC_SHEET_ENDPOINT: ${{ vars.SHEET_ENDPOINT }}
+          # 아래 값은 저장소 Settings → Secrets and variables → Actions → Variables에 넣으면 적용됩니다(비어 있으면 꺼짐).
+          NEXT_PUBLIC_GA_ID: ${{ vars.GA_ID }}
+          NEXT_PUBLIC_GOOGLE_VERIFICATION: ${{ vars.GOOGLE_VERIFICATION }}
+          NEXT_PUBLIC_NAVER_VERIFICATION: ${{ vars.NAVER_VERIFICATION }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
