@@ -1,17 +1,8 @@
-/** 퍼플베어 자체 로고(곰 얼굴을 단순화한 도형). */
-export default function Logo({ className = "" }: { className?: string }) {
-  return (
-    <span className={`inline-flex items-center gap-2 font-extrabold tracking-[-0.03em] ${className}`}>
-      <svg viewBox="0 0 32 32" aria-hidden="true" className="h-7 w-7 shrink-0">
-        <circle cx="8" cy="8" r="5" fill="var(--color-plum)" />
-        <circle cx="24" cy="8" r="5" fill="var(--color-plum)" />
-        <circle cx="16" cy="18" r="12" fill="var(--color-plum)" />
-        <ellipse cx="16" cy="22" rx="5.5" ry="4.2" fill="#fff" />
-        <circle cx="16" cy="20.6" r="1.6" fill="var(--color-ink)" />
-        <circle cx="11.2" cy="15.5" r="1.4" fill="#fff" />
-        <circle cx="20.8" cy="15.5" r="1.4" fill="#fff" />
-      </svg>
-      <span className="text-[1.05rem]">퍼플베어</span>
-    </span>
-  );
+import { asset } from "@/lib/site";
+
+/** 브랜드 로고(사용자 제공 SVG). 보라·어두운 바탕에서는 white를 씁니다. 늘리기·색 바꾸기 금지. */
+export default function Logo({ variant = "horizontal", className = "h-8 w-auto" }: { variant?: "horizontal" | "horizontal-white" | "mark-purple" | "mark-white"; className?: string }) {
+  const file = variant.startsWith("mark") ? `mark-${variant.split("-")[1]}` : variant === "horizontal-white" ? "logo-horizontal-white" : "logo-horizontal";
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src={asset(`/brand/${file}.svg`)} alt="Purple Bear Corporation" className={className} width={variant.startsWith("mark") ? 200 : 701} height={200} />;
 }

@@ -2,9 +2,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { dict, type Locale } from "@/lib/i18n";
 
 /** 모바일에서 일정 스크롤 이후 하단에 고정되는 신청 버튼 */
-export default function MobileCTA() {
+export default function MobileCTA({ locale }: { locale: Locale }) {
+  const t = dict[locale];
   const pathname = usePathname();
   const [show, setShow] = useState(false);
   useEffect(() => {
@@ -13,18 +15,12 @@ export default function MobileCTA() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-  if (pathname?.startsWith("/contact")) return null;
+  if (pathname?.startsWith(t.cta.href.replace(/\/$/, ""))) return null;
+  const cls = locale === "ko" ? "bg-plum text-white" : "bg-sun text-ink";
   return (
-    <div
-      className={`fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(12px,env(safe-area-inset-bottom))] pt-3 transition-transform duration-500 ease-[var(--ease-out-expo)] md:hidden ${
-        show ? "translate-y-0" : "translate-y-[120%]"
-      }`}
-    >
-      <Link
-        href="/contact/"
-        className="flex items-center justify-center gap-2 rounded-full bg-plum py-4 text-base font-semibold text-white shadow-[0_10px_30px_-10px_rgba(91,43,214,0.7)]"
-      >
-        무료로 신청하기 <span aria-hidden>→</span>
+    <div className={`fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(12px,env(safe-area-inset-bottom))] pt-3 transition-transform duration-500 ease-[var(--ease-out-expo)] md:hidden ${show ? "translate-y-0" : "translate-y-[120%]"}`}>
+      <Link href={t.cta.href} className={`flex items-center justify-center gap-2 rounded-full border-2 border-ink py-4 text-base font-bold ${cls}`}>
+        {t.cta.label} <span aria-hidden>→</span>
       </Link>
     </div>
   );

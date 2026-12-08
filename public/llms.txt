@@ -8,7 +8,5 @@
 - 신청: 웹사이트 문의하기 페이지
 
 ## 주요 페이지
-- 회사 소개: /about/
-- 칼럼: /columns/
-- 자주 묻는 질문: /faq/
-- 문의하기: /contact/
+- 한국 브랜드용: /ko/ (회사 소개 /ko/about/, 칼럼 /ko/columns/, 질문 /ko/faq/, 후기 /ko/reviews/, 문의 /ko/contact/)
+- 台灣創作者招募（繁體中文）: /zh-tw/ (關於我們 /zh-tw/about/, 常見問題 /zh-tw/faq/, 報名 /zh-tw/apply/)

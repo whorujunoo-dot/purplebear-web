@@ -1,24 +1,29 @@
-@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-sans: var(--font-body-ko), var(--font-body-tc), -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-logo: var(--font-logo), sans-serif;
 
-  /* 색상: 따뜻한 오프화이트 바탕 + 거의 검정 글자 + 보라 단일 강조색 */
-  --color-paper: #f7f6f3;
-  --color-paper-2: #efede8;
-  --color-ink: #17161a;
-  --color-ink-2: #4a4851;
-  --color-ink-3: #8a8792;
-  --color-line: #e2dfd8;
-  --color-plum: #5b2bd6;
-  --color-plum-dark: #3f1a9e;
-  --color-plum-soft: #ece6ff;
-  --color-night: #141218;
+  /* 브랜드 색 (docs/brand/brand-tokens.css) + C 시안의 굵은 선·색면 구성
+     plum = 자두보라(한국·주요 버튼), sun = 연보라(대만 쪽 색면), red = 인주색(화면당 한 곳) */
+  --color-paper: #f4efe6;
+  --color-paper-2: #fbf8f2;
+  --color-ink: #2b2622;
+  --color-ink-2: #5c544c;
+  --color-ink-3: #8b8178;
+  --color-line: #e2d9c9;
+  --color-plum: #5e2a6e;
+  --color-plum-dark: #4a1f58;
+  --color-plum-soft: #ede3f1;
+  --color-sun: #b99ad6;
+  --color-sun-dark: #a684c9;
+  --color-sun-soft: #f1e9f8;
+  --color-red: #c2412d;
+  --color-night: #2b2622;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
-  --animate-marquee: marquee 40s linear infinite;
+  --animate-marquee: marquee 38s linear infinite;
   @keyframes marquee {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
@@ -29,15 +34,21 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   background: var(--color-paper);
   color: var(--color-ink);
-  font-feature-settings: "ss06";
   word-break: keep-all;
   overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
+[lang="zh-Hant-TW"] { word-break: normal; line-break: strict; font-family: var(--font-body-tc), var(--font-body-ko), "PingFang TC", "Microsoft JhengHei", sans-serif; }
+
+/* 제목은 브랜드 명조(한국어 고운바탕, 번체 Noto Serif TC) */
+h1, h2, h3, .font-title { font-family: var(--font-title-ko), var(--font-title-tc), serif; letter-spacing: -0.02em !important; }
+[lang="zh-Hant-TW"] h1, [lang="zh-Hant-TW"] h2, [lang="zh-Hant-TW"] h3, [lang="zh-Hant-TW"] .font-title { font-family: var(--font-title-tc), serif; letter-spacing: 0 !important; }
+.font-logo { font-family: var(--font-logo), sans-serif; }
 
 ::selection { background: var(--color-plum); color: white; }
+.bg-white { background-color: var(--color-paper-2) !important; }
 
-/* 스크롤 등장 효과 */
+/* 스크롤 등장 효과 (자바스크립트가 켜져 있을 때만 숨김) */
 .js .reveal {
   opacity: 0;
   transform: translateY(28px);
@@ -54,12 +65,12 @@ body {
 
 /* 칼럼 본문 */
 .prose-pb { font-size: 1.0625rem; line-height: 1.85; color: var(--color-ink-2); }
-.prose-pb h2 { font-size: 1.5rem; line-height: 1.4; font-weight: 700; color: var(--color-ink); margin: 2.75rem 0 1rem; letter-spacing: -0.02em; }
-.prose-pb h3 { font-size: 1.2rem; font-weight: 700; color: var(--color-ink); margin: 2rem 0 0.75rem; }
+.prose-pb h2 { font-size: 1.6rem; line-height: 1.35; font-weight: 900; color: var(--color-ink); margin: 2.75rem 0 1rem; letter-spacing: -0.03em; }
+.prose-pb h3 { font-size: 1.2rem; font-weight: 800; color: var(--color-ink); margin: 2rem 0 0.75rem; }
 .prose-pb p { margin: 0 0 1.25rem; }
 .prose-pb ul, .prose-pb ol { margin: 0 0 1.25rem 1.25rem; }
 .prose-pb ul { list-style: disc; } .prose-pb ol { list-style: decimal; }
 .prose-pb li { margin: 0.35rem 0; }
 .prose-pb a { color: var(--color-plum); text-decoration: underline; text-underline-offset: 3px; }
-.prose-pb strong { color: var(--color-ink); font-weight: 700; }
-.prose-pb blockquote { border-left: 3px solid var(--color-plum); padding: 0.25rem 0 0.25rem 1.25rem; margin: 1.5rem 0; color: var(--color-ink); }
+.prose-pb strong { color: var(--color-ink); font-weight: 800; }
+.prose-pb hr { border: 0; border-top: 2px solid var(--color-ink); margin: 2.5rem 0; }

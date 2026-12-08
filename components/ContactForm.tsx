@@ -8,7 +8,7 @@ const taiwanStatus = ["대만에서 이미 판매 중", "대만 판매 준비 �
 type Status = "idle" | "sending" | "done" | "error";
 
 const inputCls =
-  "w-full rounded-2xl border border-line bg-white px-4 py-3.5 text-base outline-none transition-[border-color,box-shadow] placeholder:text-ink-3 focus:border-plum focus:ring-4 focus:ring-plum/15";
+  "w-full rounded-2xl border-2 border-ink bg-white px-4 py-3.5 text-base outline-none transition-[border-color,box-shadow] placeholder:text-ink-3 focus:border-plum focus:ring-4 focus:ring-plum/15";
 
 function Field({ label, required, children, hint }: { label: string; required?: boolean; children: React.ReactNode; hint?: string }) {
   return (
@@ -46,6 +46,7 @@ export default function ContactForm() {
     setStatus("sending");
     const body = new URLSearchParams();
     data.forEach((v, k) => body.append(k, String(v)));
+    body.append("type", "brand");
     body.append("source", utm);
     body.append("page", window.location.href);
     try {
@@ -60,7 +61,7 @@ export default function ContactForm() {
 
   if (status === "done") {
     return (
-      <div className="rounded-[2rem] bg-plum px-7 py-14 text-white md:px-12 md:py-20" role="status">
+      <div className="rounded-[2rem] border-2 border-ink bg-plum px-7 py-14 text-white md:px-12 md:py-20" role="status">
         <p className="text-sm font-semibold text-white/70">신청 완료</p>
         <p className="mt-4 text-[clamp(1.6rem,3.4vw,2.4rem)] font-bold leading-[1.3] tracking-[-0.03em]">
           신청해 주셔서 감사합니다.
@@ -93,7 +94,7 @@ export default function ContactForm() {
           {categories.map((c, i) => (
             <label key={c} className="cursor-pointer">
               <input type="radio" name="category" value={c} required={i === 0} className="peer sr-only" />
-              <span className="inline-block rounded-full border border-line bg-white px-4 py-2.5 text-[15px] transition-colors peer-checked:border-plum peer-checked:bg-plum peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-plum/25">
+              <span className="inline-block rounded-full border-2 border-ink bg-white px-4 py-2.5 text-[15px] font-semibold transition-colors peer-checked:border-plum peer-checked:bg-plum peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-plum/25">
                 {c}
               </span>
             </label>
@@ -106,7 +107,7 @@ export default function ContactForm() {
           {taiwanStatus.map((c, i) => (
             <label key={c} className="cursor-pointer">
               <input type="radio" name="taiwan" value={c} required={i === 0} className="peer sr-only" />
-              <span className="inline-block rounded-full border border-line bg-white px-4 py-2.5 text-[15px] transition-colors peer-checked:border-plum peer-checked:bg-plum peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-plum/25">
+              <span className="inline-block rounded-full border-2 border-ink bg-white px-4 py-2.5 text-[15px] font-semibold transition-colors peer-checked:border-plum peer-checked:bg-plum peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-plum/25">
                 {c}
               </span>
             </label>
@@ -125,7 +126,7 @@ export default function ContactForm() {
       {/* 스팸 방지: 사람에게는 보이지 않는 칸 */}
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 
-      <div className="rounded-2xl bg-paper-2 p-5 text-sm leading-relaxed text-ink-2">
+      <div className="rounded-2xl border-2 border-ink bg-paper-2 p-5 text-sm leading-relaxed text-ink-2">
         <p className="font-semibold text-ink">개인정보 수집·이용 안내</p>
         <ul className="mt-2 space-y-1">
           <li>수집 항목: 브랜드·회사명, 담당자 이름, 연락처, 이메일, 문의 내용</li>
@@ -148,7 +149,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="w-full rounded-full bg-plum py-4 text-lg font-semibold text-white transition-all duration-300 hover:bg-plum-dark disabled:opacity-60 md:w-auto md:px-12"
+        className="w-full rounded-full border-2 border-ink bg-plum py-4 text-lg font-bold text-white transition-all duration-300 hover:bg-plum-dark disabled:opacity-60 md:w-auto md:px-12"
       >
         {status === "sending" ? "보내는 중…" : "무료로 신청하기"}
       </button>
