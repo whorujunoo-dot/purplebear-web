@@ -5,8 +5,9 @@
 - 대상: 대만 진출을 준비하거나 대만 반응을 확인하고 싶은 한국 브랜드
 - 서비스: 대만 인플루언서 모집·선별, 번체 중국어 소통·일정 관리, 인스타그램·스레드 체험 콘텐츠 게시, 결과 보고
 - 비용: 현재 모집 중인 한국 브랜드는 서비스 비용 없이 참여 (체험용 제품만 준비)
-- 신청: 웹사이트 문의하기 페이지
+- 신청: https://purplebearcorp.com/ko/contact/
+- 웹사이트: https://purplebearcorp.com/
 
 ## 주요 페이지
-- 한국 브랜드용: /ko/ (회사 소개 /ko/about/, 칼럼 /ko/columns/, 질문 /ko/faq/, 후기 /ko/reviews/, 문의 /ko/contact/)
-- 台灣創作者招募（繁體中文）: /zh-tw/ (關於我們 /zh-tw/about/, 常見問題 /zh-tw/faq/, 報名 /zh-tw/apply/)
+- 한국 브랜드용: https://purplebearcorp.com/ko/ (회사 소개 /ko/about/, 칼럼 /ko/columns/, 질문 /ko/faq/, 후기 /ko/reviews/, 문의 /ko/contact/)
+- 台灣創作者招募（繁體中文）: https://purplebearcorp.com/zh-tw/ (關於我們 /zh-tw/about/, 常見問題 /zh-tw/faq/, 創作者心得 /zh-tw/reviews/, 報名 /zh-tw/apply/, 隱私權政策 /zh-tw/privacy/)

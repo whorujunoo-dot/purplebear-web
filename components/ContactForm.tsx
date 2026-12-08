@@ -1,6 +1,8 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { site } from "@/lib/site";
+import { trackLead } from "@/lib/track";
 
 const categories = ["화장품·뷰티", "식품·건강식품", "생활용품", "패션·잡화", "유아·반려동물", "기타"];
 const taiwanStatus = ["대만에서 이미 판매 중", "대만 판매 준비 중", "아직 계획 없음"];
@@ -53,6 +55,7 @@ export default function ContactForm() {
       // 구글 Apps Script는 다른 주소로 응답을 넘기기 때문에 no-cors로 보냅니다.
       await fetch(site.sheetEndpoint, { method: "POST", mode: "no-cors", body });
       setStatus("done");
+      trackLead("brand");
       form.reset();
     } catch {
       setStatus("error");
@@ -63,7 +66,7 @@ export default function ContactForm() {
     return (
       <div className="rounded-[2rem] border-2 border-ink bg-plum px-7 py-14 text-white md:px-12 md:py-20" role="status">
         <p className="text-sm font-semibold text-white/70">신청 완료</p>
-        <p className="mt-4 text-[clamp(1.6rem,3.4vw,2.4rem)] font-bold leading-[1.3] tracking-[-0.03em]">
+        <p className="mt-4 font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">
           신청해 주셔서 감사합니다.
           <br />
           확인 후 남겨 주신 연락처로 연락드리겠습니다.
@@ -133,7 +136,7 @@ export default function ContactForm() {
           <li>이용 목적: 서비스 상담 및 진행 안내</li>
           <li>보유 기간: 상담 종료 후 1년, 이후 지체 없이 파기</li>
         </ul>
-        <p className="mt-2">동의를 거부할 수 있으나, 거부 시 상담 신청이 어렵습니다.</p>
+        <p className="mt-2">동의를 거부할 수 있으나, 거부 시 상담 신청이 어렵습니다. 자세한 내용은 <Link href="/ko/privacy/" className="underline underline-offset-4">개인정보 처리방침</Link>을 확인해 주세요.</p>
         <label className="mt-4 flex cursor-pointer items-start gap-3 text-[15px] text-ink">
           <input type="checkbox" name="consent" value="동의" required className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-plum)]" />
           개인정보 수집·이용에 동의합니다. <span className="text-plum">*</span>

@@ -28,7 +28,7 @@ export default function TwAbout() {
         <Container className="grid gap-5 md:grid-cols-3">
           {points.map((p, i) => (
             <Reveal key={p.t} delay={i * 100} className="rounded-3xl border-2 border-ink bg-paper-2 p-8">
-              <p className="font-title text-2xl font-black">{p.t}</p>
+              <p className="text-[20px] font-bold leading-[1.4] md:text-[24px]">{p.t}</p>
               <p className="mt-3 leading-relaxed text-ink-2">{p.d}</p>
             </Reveal>
           ))}
@@ -36,7 +36,7 @@ export default function TwAbout() {
       </section>
       <section className="border-t-2 border-ink bg-plum py-16 text-center text-white md:py-24">
         <Container>
-          <p className="font-title text-[clamp(1.8rem,4vw,3rem)] font-black">一起把韓國好物介紹給更多台灣人。</p>
+          <p className="font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">一起把韓國好物介紹給更多台灣人。</p>
           <Link href="/zh-tw/apply/" className="mt-8 inline-flex rounded-full border-2 border-ink bg-sun px-7 py-4 font-bold text-ink">立即報名 →</Link>
         </Container>
       </section>

@@ -38,11 +38,11 @@ body {
   overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
-[lang="zh-Hant-TW"] { word-break: normal; line-break: strict; font-family: var(--font-body-tc), var(--font-body-ko), "PingFang TC", "Microsoft JhengHei", sans-serif; }
+[lang="zh-Hant-TW"], [lang="zh-Hant-TW"] body { word-break: normal; line-break: strict; font-family: var(--font-body-tc), var(--font-body-ko), "PingFang TC", "Microsoft JhengHei", sans-serif; }
 
 /* 제목은 브랜드 명조(한국어 고운바탕, 번체 Noto Serif TC) */
-h1, h2, h3, .font-title { font-family: var(--font-title-ko), var(--font-title-tc), serif; letter-spacing: -0.02em !important; }
-[lang="zh-Hant-TW"] h1, [lang="zh-Hant-TW"] h2, [lang="zh-Hant-TW"] h3, [lang="zh-Hant-TW"] .font-title { font-family: var(--font-title-tc), serif; letter-spacing: 0 !important; }
+h1, h2, .font-title { font-family: var(--font-title-ko), var(--font-title-tc), serif; letter-spacing: -0.02em !important; }
+[lang="zh-Hant-TW"] h1, [lang="zh-Hant-TW"] h2, [lang="zh-Hant-TW"] .font-title { font-family: var(--font-title-tc), serif; letter-spacing: 0 !important; }
 .font-logo { font-family: var(--font-logo), sans-serif; }
 
 ::selection { background: var(--color-plum); color: white; }

@@ -19,7 +19,7 @@ export default function ReviewsPage() {
           {reviews.length === 0 ? (
             <Reveal className="rounded-[2rem] border-2 border-dashed border-ink bg-white px-7 py-16 text-center md:py-24">
               <p className="text-sm font-semibold text-plum">첫 후기를 준비하고 있습니다</p>
-              <p className="mx-auto mt-4 max-w-xl text-[clamp(1.5rem,3vw,2.2rem)] font-bold leading-[1.35] tracking-[-0.03em]">
+              <p className="mx-auto mt-4 max-w-xl font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">
                 지금 신청하시는 브랜드가 퍼플베어의 첫 번째 사례가 됩니다.
               </p>
               <p className="mx-auto mt-4 max-w-md leading-relaxed text-ink-2">
