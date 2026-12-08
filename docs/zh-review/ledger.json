@@ -81,10 +81,10 @@
       }
     },
     "components/InfluencerForm.tsx": {
-      "hash": "b4f186d98710a285",
+      "hash": "ec05f2350bd4d1ff",
       "ai_review": {
         "date": "2026-12-09",
-        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+        "report": "docs/zh-review/reports/2026-12-09-retention-and-disclosure.md"
       },
       "native_review": {
         "status": "pending"
@@ -111,10 +111,10 @@
       }
     },
     "lib/twContent.ts": {
-      "hash": "bfff5fdde33fdc77",
+      "hash": "cb09ae2d3f812404",
       "ai_review": {
-        "date": "2026-12-08",
-        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-retention-and-disclosure.md"
       },
       "native_review": {
         "status": "pending"
@@ -171,10 +171,10 @@
       }
     },
     "lib/privacy.ts": {
-      "hash": "be25e09dcaafd47b",
+      "hash": "d1f7f2ff2ac0c7a3",
       "ai_review": {
         "date": "2026-12-09",
-        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+        "report": "docs/zh-review/reports/2026-12-09-retention-and-disclosure.md"
       },
       "native_review": {
         "status": "pending"
