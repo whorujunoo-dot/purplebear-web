@@ -24,7 +24,7 @@ export default function KoHome() {
   return (
     <>
       {/* 첫 화면 */}
-      <section className="border-b-2 border-ink bg-plum text-white">
+      <section className="overflow-hidden border-b-2 border-ink bg-plum text-white">
         <Container className="grid items-center gap-12 pb-16 pt-12 md:grid-cols-[1.3fr_1fr] md:gap-10 md:pb-24 md:pt-20">
           <div>
             <Reveal>
