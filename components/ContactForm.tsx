@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { site } from "@/lib/site";
 
@@ -133,7 +134,7 @@ export default function ContactForm() {
           <li>이용 목적: 서비스 상담 및 진행 안내</li>
           <li>보유 기간: 상담 종료 후 1년, 이후 지체 없이 파기</li>
         </ul>
-        <p className="mt-2">동의를 거부할 수 있으나, 거부 시 상담 신청이 어렵습니다.</p>
+        <p className="mt-2">동의를 거부할 수 있으나, 거부 시 상담 신청이 어렵습니다. 자세한 내용은 <Link href="/ko/privacy/" className="underline underline-offset-4">개인정보 처리방침</Link>을 확인해 주세요.</p>
         <label className="mt-4 flex cursor-pointer items-start gap-3 text-[15px] text-ink">
           <input type="checkbox" name="consent" value="동의" required className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-plum)]" />
           개인정보 수집·이용에 동의합니다. <span className="text-plum">*</span>
