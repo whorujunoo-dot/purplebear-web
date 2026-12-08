@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Container } from "@/components/Section";
 import { getAllColumns, getColumn } from "@/lib/columns";
 import { SITE_URL, site } from "@/lib/site";
+import { ogFor } from "@/lib/meta";
 
 export const dynamicParams = false;
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: c.description,
     keywords: c.keywords,
     alternates: { canonical: "./" },
-    openGraph: { type: "article", title: c.title, description: c.description, publishedTime: c.date },
+    openGraph: ogFor("ko", { type: "article", title: c.title, description: c.description, publishedTime: c.date, modifiedTime: c.updated ?? c.date }),
   };
 }
 

@@ -28,6 +28,10 @@ jobs:
         env:
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
           NEXT_PUBLIC_SHEET_ENDPOINT: ${{ vars.SHEET_ENDPOINT }}
+          # 아래 값은 저장소 Settings → Secrets and variables → Actions → Variables에 넣으면 적용됩니다(비어 있으면 꺼짐).
+          NEXT_PUBLIC_GA_ID: ${{ vars.GA_ID }}
+          NEXT_PUBLIC_GOOGLE_VERIFICATION: ${{ vars.GOOGLE_VERIFICATION }}
+          NEXT_PUBLIC_NAVER_VERIFICATION: ${{ vars.NAVER_VERIFICATION }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
