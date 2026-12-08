@@ -112,12 +112,12 @@ export default function KoHome() {
             <Eyebrow dark>퍼플베어가 하는 일</Eyebrow>
             <H2 className="mt-4 max-w-4xl">섭외부터 결과 보고까지, 대만 현지에서 대신 챙깁니다.</H2>
           </Reveal>
-          <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-2">
+          <div className="mt-12 border-b-2 border-white/30 md:mt-16">
             {services.map((s, i) => (
-              <Reveal key={s.no} delay={(i % 2) * 100} className={`rounded-3xl p-8 md:p-10 ${i === 0 ? "bg-sun text-ink" : i === 3 ? "bg-plum" : "border-2 border-white/25"}`}>
-                <span className="text-sm font-black opacity-70">{s.no}</span>
-                <h3 className="mt-6 text-2xl font-black tracking-[-0.03em] md:text-3xl">{s.title}</h3>
-                <p className={`mt-3 max-w-md leading-relaxed ${i === 0 ? "text-ink-2" : "text-white/70"}`}>{s.desc}</p>
+              <Reveal key={s.no} delay={i * 80} className="grid gap-3 border-t-2 border-white/30 py-7 md:grid-cols-[120px_1fr_1.3fr] md:items-baseline md:gap-8 md:py-9">
+                <span className="font-title text-[40px] font-bold leading-none text-sun md:text-[56px]">{s.no}</span>
+                <h3 className="!font-sans text-[20px] font-bold leading-[1.35] !tracking-[-0.02em] md:text-[26px]">{s.title}</h3>
+                <p className="text-[16px] leading-[1.75] text-white/70 md:text-[17px]">{s.desc}</p>
               </Reveal>
             ))}
           </div>
@@ -196,12 +196,14 @@ export default function KoHome() {
       </section>
 
       {/* 마지막 신청 유도 */}
-      <section className="border-t-2 border-ink bg-plum py-20 text-center text-white md:py-28">
+      <section className="border-t-2 border-ink bg-plum py-14 text-white md:py-20">
         <Container>
-          <Reveal>
-            <H2 className="mx-auto max-w-3xl">대만 소비자의 첫 반응, 비용 없이 확인해 보세요.</H2>
-            <p className="mx-auto mt-5 max-w-md leading-relaxed text-white/80">양식 작성은 1분이면 끝납니다. 확인 후 남겨 주신 연락처로 연락드립니다.</p>
-            <Link href="/ko/contact/" className="mt-9 inline-flex items-center gap-2 rounded-full border-2 border-ink bg-sun px-8 py-4 font-bold text-ink transition-transform hover:-translate-y-0.5">
+          <Reveal className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
+            <div>
+              <H2 className="max-w-3xl">대만 소비자의 첫 반응,<br />비용 없이 확인해 보세요.</H2>
+              <p className="mt-5 max-w-md text-[17px] leading-[1.75] text-white/80">양식 작성은 1분이면 끝납니다. 확인 후 남겨 주신 연락처로 연락드립니다.</p>
+            </div>
+            <Link href="/ko/contact/" className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border-2 border-ink bg-sun px-8 py-4 text-[17px] font-bold text-ink transition-transform hover:-translate-y-0.5 md:self-auto">
               무료로 신청하기 <span aria-hidden>→</span>
             </Link>
           </Reveal>
