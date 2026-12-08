@@ -13,34 +13,19 @@ export const metadata: Metadata = {
 export default function Gate() {
   return (
     <div className="flex min-h-[100svh] flex-col">
-      <header className="border-b-2 border-ink">
-        <Container className="flex h-16 items-center justify-between md:h-[72px]">
-          <Logo className="h-8 w-auto md:h-9" />
-          <span className="text-sm font-bold">KR ⇄ TW</span>
-        </Container>
-      </header>
-
-      <Container className="w-full">
-        <p
-          className="font-logo select-none pt-6 text-[clamp(5rem,19vw,17rem)] font-extrabold leading-[0.82] tracking-[-0.075em] md:pt-8"
-          aria-hidden="true"
-        >
-          KR<span className="text-plum">⇄</span>TW
-        </p>
-        <div className="mt-4 flex flex-wrap justify-between gap-2 border-b-2 border-ink pb-4 text-sm font-bold md:text-[15px]">
-          <h1>한국 브랜드 × 대만 인플루언서 마케팅 에이전시</h1>
-          <span>퍼플베어 코퍼레이션 · Purple Bear</span>
-        </div>
+      <Container className="flex w-full flex-col items-center pb-10 pt-12 text-center md:pb-14 md:pt-16">
+        <Logo className="h-auto w-[min(80vw,560px)]" />
+        <h1 className="mt-6 !font-sans text-[16px] font-bold !tracking-normal text-ink-2 md:text-[18px]">한국 브랜드 × 대만 인플루언서 마케팅 에이전시</h1>
       </Container>
 
-      <div className="grid flex-1 md:grid-cols-2">
+      <div className="grid flex-1 border-t-2 border-ink md:grid-cols-2">
         <Link
           href="/ko/"
           lang="ko"
           className="group flex min-h-[260px] flex-col justify-between gap-8 border-b-2 border-ink bg-plum px-5 py-8 text-white md:min-h-[340px] md:border-b-0 md:border-r-2 md:px-10 md:py-10"
         >
-          <span className="text-sm font-bold">한국 브랜드 →</span>
-          <span className="text-[clamp(2.25rem,4.6vw,4rem)] font-black leading-[1.02] tracking-[-0.055em]">
+          <span className="text-[15px] font-bold">한국 브랜드 →</span>
+          <span className="font-title text-[clamp(2.25rem,4.4vw,3.75rem)] font-bold leading-[1.15]">
             대만에서
             <br />
             팔리고 싶다면.
@@ -49,7 +34,7 @@ export default function Gate() {
             <span className="rounded-full border-2 border-white px-6 py-3 font-bold transition-colors group-hover:bg-white group-hover:text-plum">
               한국 페이지로
             </span>
-            <span className="text-sm text-white/75">대만 인플루언서 체험 · 참여 비용 0원</span>
+            <span className="text-[15px] text-white/75">대만 인플루언서 체험 · 참여 비용 0원</span>
           </span>
         </Link>
         <Link
@@ -57,8 +42,8 @@ export default function Gate() {
           lang="zh-Hant-TW"
           className="group flex min-h-[260px] flex-col justify-between gap-8 bg-sun px-5 py-8 text-ink md:min-h-[340px] md:px-10 md:py-10"
         >
-          <span className="text-sm font-bold">台灣創作者 →</span>
-          <span className="text-[clamp(2.25rem,4.6vw,4rem)] font-black leading-[1.08] tracking-[-0.03em]">
+          <span className="text-[15px] font-bold">台灣創作者 →</span>
+          <span className="font-title text-[clamp(2.25rem,4.4vw,3.75rem)] font-bold leading-[1.2]">
             韓國好物，
             <br />
             先用先分享。
@@ -67,7 +52,7 @@ export default function Gate() {
             <span className="rounded-full border-2 border-ink px-6 py-3 font-bold transition-colors group-hover:bg-ink group-hover:text-sun">
               前往台灣頁面
             </span>
-            <span className="text-sm text-ink-2">免費體驗韓國品牌 · 創作者招募中</span>
+            <span className="text-[15px] text-ink-2">免費體驗韓國品牌 · 創作者招募中</span>
           </span>
         </Link>
       </div>
