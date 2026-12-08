@@ -3,9 +3,6 @@
  * 설정 방법: docs/google-sheet-setup.md
  */
 
-// 새 문의가 오면 알림 메일을 받을 주소 (원하지 않으면 빈칸 '' 으로 두세요)
-const NOTIFY_EMAIL = '';
-
 const SHEET_NAME = '문의';
 const HEADERS = ['접수 시각', '브랜드·회사명', '담당자', '연락처', '이메일', '제품 분야', '대만 판매 현황', '제품 링크', '문의 내용', '개인정보 동의', '유입 경로', '접수 페이지', '처리 상태'];
 
@@ -25,13 +22,6 @@ function doPost(e) {
       clean(p.consent), clean(p.source), clean(p.page), '신규',
     ]);
 
-    if (NOTIFY_EMAIL) {
-      MailApp.sendEmail({
-        to: NOTIFY_EMAIL,
-        subject: '[퍼플베어] 새 문의: ' + (p.brand || '브랜드명 없음'),
-        body: HEADERS.slice(1, 9).map((h, i) => h + ': ' + ([p.brand, p.name, p.phone, p.email, p.category, p.taiwan, p.link, p.message][i] || '')).join('\n'),
-      });
-    }
     return json({ ok: true });
   } catch (err) {
     return json({ ok: false, error: String(err) });

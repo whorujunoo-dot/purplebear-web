@@ -9,7 +9,9 @@ export const site = {
   description:
     "대만 현지 인플루언서가 한국 브랜드의 제품을 직접 체험하고 소개합니다. 대만 진출을 준비하는 한국 브랜드를 위한 인플루언서 마케팅 에이전시, 퍼플베어 코퍼레이션.",
   // 구글 시트 연동 주소 (Apps Script 웹앱 URL). docs/google-sheet-setup.md 참고.
-  sheetEndpoint: process.env.NEXT_PUBLIC_SHEET_ENDPOINT || "",
+  sheetEndpoint:
+    process.env.NEXT_PUBLIC_SHEET_ENDPOINT ||
+    "https://script.google.com/macros/s/AKfycbwznWXOURjLaFzHN1Y6vqHtL3BGbhQN1wf_mn1ExKlIVAn-Q3q3qOt_ImP_6XIVbVNfjQ/exec",
   // 인스타그램·스레드 계정이 정해지면 채워 주세요. 비어 있으면 화면에 표시되지 않습니다.
   instagram: "",
   threads: "",

@@ -9,7 +9,6 @@
 ## 2. 스크립트 붙여넣기
 1. 시트 메뉴에서 **확장 프로그램 → Apps Script** 클릭.
 2. 열린 화면의 기존 코드를 모두 지우고, 이 저장소의 `google-apps-script/Code.gs` 내용을 통째로 붙여넣습니다.
-3. 새 문의를 메일로도 받고 싶다면 맨 위 `const NOTIFY_EMAIL = '';` 의 따옴표 안에 받을 메일 주소를 적습니다.
 4. 저장(디스크 모양 아이콘 또는 Ctrl+S).
 
 ## 3. 웹앱으로 배포
@@ -24,11 +23,8 @@
 5. 나오는 **웹 앱 URL** (`https://script.google.com/macros/s/.../exec`)을 복사합니다.
 
 ## 4. 웹사이트에 주소 넣기
-- 복사한 URL을 Claude에게 보내 주시면 연결까지 처리합니다.
-- 직접 하실 경우: GitHub 저장소 → Settings → Secrets and variables → Actions → **Variables** 탭 → New repository variable
-  - Name: `SHEET_ENDPOINT`
-  - Value: 복사한 URL
-  - 그다음 Actions 탭에서 "GitHub Pages 배포"를 다시 실행합니다.
+- `lib/site.ts`의 `sheetEndpoint` 주소를 복사한 URL로 바꿉니다. (현재 연결된 시트: 구글 드라이브의 '퍼플베어 문의')
+- 또는 GitHub 저장소 변수 `SHEET_ENDPOINT`에 넣으면 그 값이 우선 적용됩니다.
 
 ## 5. 확인
 - 웹 앱 URL을 브라우저에서 열었을 때 `정상 작동 중` 문구가 나오면 성공입니다.
