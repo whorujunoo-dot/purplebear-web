@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { site } from "@/lib/site";
+import { trackLead } from "@/lib/track";
 
 const followers = ["1千以下", "1千–1萬", "1萬–5萬", "5萬–10萬", "10萬以上"];
 const fields = ["美妝保養", "美食", "居家生活", "時尚穿搭", "母嬰寵物", "其他"];
@@ -64,6 +65,7 @@ export default function InfluencerForm() {
     try {
       await fetch(site.sheetEndpoint, { method: "POST", mode: "no-cors", body });
       setStatus("done");
+      trackLead("influencer");
       form.reset();
     } catch {
       setStatus("error");
