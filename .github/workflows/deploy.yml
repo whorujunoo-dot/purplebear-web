@@ -24,6 +24,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: 번체 중국어 검수 관문
+        run: node scripts/zh-check.mjs
       # 빌드 때 받는 구글 글꼴을 저장해 두고 다음 배포에 재사용합니다(글꼴 서버 일시 오류 대비).
       - uses: actions/cache@v4
         with:

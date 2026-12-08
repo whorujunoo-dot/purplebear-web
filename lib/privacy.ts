@@ -10,7 +10,7 @@ export const privacyKo: PrivacySection[] = [
     h: "1. 처리하는 개인정보 항목과 목적",
     li: [
       "브랜드 상담 신청(/ko/contact/): 브랜드·회사명, 담당자 이름, 연락처, 이메일, 제품 분야, 대만 판매 현황, 제품·스토어 링크, 문의 내용 — 서비스 상담 및 진행 안내",
-      "대만 크리에이터 신청(/zh-tw/apply/): 이름 또는 닉네임, 이메일, 인스타그램·스레드 계정, LINE ID, 팔로워 규모, 관심 분야, 남긴 말 — 체험 참여 심사, 브랜드 매칭, 연락",
+      "대만 크리에이터 신청(/zh-tw/apply/): 이름 또는 닉네임, 이메일, 인스타그램·스레드 계정, LINE ID, 팔로워 규모, 관심 분야, 남긴 말, 신청서로 들어온 경로(이전 페이지 주소) — 체험 참여 심사, 브랜드 매칭, 연락",
       "사이트 이용 통계: 방문 페이지, 유입 경로, 기기·브라우저 정보, 대략적인 지역 등 — 사이트 개선과 이용 현황 파악(구글 애널리틱스, 개인을 직접 식별하지 않는 형태)",
     ],
   },
@@ -65,13 +65,13 @@ export const privacyTw: PrivacySection[] = [
   {
     h: "一、蒐集者與蒐集目的",
     p: [
-      `本網站由 ${privacyContact.ownerTw} 經營。我們蒐集你的個人資料，用於創作者報名審核、與韓國品牌的合作配對，以及合作相關聯繫。`,
+      `本網站由 ${privacyContact.ownerTw}管理。我們蒐集你的個人資料，用於創作者報名審核、與韓國品牌的合作配對，以及合作相關聯繫。`,
     ],
   },
   {
     h: "二、蒐集的個人資料類別",
     li: [
-      "報名表（/zh-tw/apply/）：名字或暱稱、Email、Instagram／Threads 帳號、LINE ID、粉絲人數、分享領域、留言",
+      "報名表（/zh-tw/apply/）：名字或暱稱、Email、Instagram／Threads 帳號、LINE ID、粉絲人數、分享領域、留言，以及你從哪個網頁連到報名表（來源網址）",
       "網站使用統計：瀏覽頁面、來源、裝置與瀏覽器資訊、大致地區等（Google Analytics，不直接識別個人）",
     ],
   },
@@ -88,15 +88,16 @@ export const privacyTw: PrivacySection[] = [
     h: "四、使用的外部服務",
     li: [
       "Google LLC（美國）：報名資料儲存（Google 試算表、Apps Script）、網站使用統計（Google Analytics）",
-      "GitHub, Inc.（美國）：網站主機",
-      "Cloudflare, Inc.（美國）：網域連線（DNS）",
+      "GitHub, Inc.（美國）：網站代管",
+      "Cloudflare, Inc.（美國）：網域名稱解析（DNS）",
     ],
   },
   {
     h: "五、你的權利",
     p: [
-      "你可以隨時請求查詢、閱覽、製給複製本、補充或更正、停止蒐集處理利用，或刪除你的個人資料。請寄信至下方 Email，我們會盡快處理。",
+      "你可以隨時請求查詢、閱覽、製給複製本、補充或更正、停止蒐集、處理或利用，或刪除你的個人資料。請寄信至下方 Email，我們會盡快處理。",
       "若不提供必要資料，將無法完成報名。",
+      "若不希望我們蒐集你的網站使用統計資料，可以使用瀏覽器的 Cookie 封鎖功能，或安裝 Google Analytics 停用外掛程式。",
     ],
   },
   { h: "六、聯絡方式", li: [`${privacyContact.ownerTw}`, `Email：${privacyContact.email}`] },

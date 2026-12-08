@@ -10,4 +10,4 @@
 
 ## 주요 페이지
 - 한국 브랜드용: https://purplebearcorp.com/ko/ (회사 소개 /ko/about/, 칼럼 /ko/columns/, 질문 /ko/faq/, 후기 /ko/reviews/, 문의 /ko/contact/)
-- 台灣創作者招募（繁體中文）: https://purplebearcorp.com/zh-tw/ (關於我們 /zh-tw/about/, 常見問題 /zh-tw/faq/, 報名 /zh-tw/apply/)
+- 台灣創作者招募（繁體中文）: https://purplebearcorp.com/zh-tw/ (關於我們 /zh-tw/about/, 常見問題 /zh-tw/faq/, 創作者心得 /zh-tw/reviews/, 報名 /zh-tw/apply/, 隱私權政策 /zh-tw/privacy/)

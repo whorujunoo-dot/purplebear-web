@@ -1,0 +1,184 @@
+{
+  "files": {
+    "app/zh-tw/about/page.tsx": {
+      "hash": "988d12b6747804b5",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/apply/page.tsx": {
+      "hash": "7458c1c60ee4df92",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/faq/page.tsx": {
+      "hash": "e8550c9eeceaa234",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/layout.tsx": {
+      "hash": "8d04965042c6e900",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/page.tsx": {
+      "hash": "4bd7e8a709028970",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/reviews/page.tsx": {
+      "hash": "eecf1c2a5446e433",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/Footer.tsx": {
+      "hash": "fe2c27e14f6b5cb4",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/HeroVisual.tsx": {
+      "hash": "0440bd6b1dbfad4a",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/InfluencerForm.tsx": {
+      "hash": "b4f186d98710a285",
+      "ai_review": {
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/LangHint.tsx": {
+      "hash": "b209c1941e4ebd14",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "lib/i18n.ts": {
+      "hash": "26cb9e0deb13c778",
+      "ai_review": {
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "lib/twContent.ts": {
+      "hash": "bfff5fdde33fdc77",
+      "ai_review": {
+        "date": "2026-12-08",
+        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "public/llms.txt": {
+      "hash": "d1f828702c959428",
+      "ai_review": {
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/(main)/page.tsx": {
+      "hash": "77aee0092c495859",
+      "ai_review": {
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/global-not-found.tsx": {
+      "hash": "d0c7dfe4510f4565",
+      "ai_review": {
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "app/zh-tw/privacy/page.tsx": {
+      "hash": "33853ccbe704825e",
+      "ai_review": {
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "components/RootShell.tsx": {
+      "hash": "067e729677e73b80",
+      "ai_review": {
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    },
+    "lib/privacy.ts": {
+      "hash": "be25e09dcaafd47b",
+      "ai_review": {
+        "date": "2026-12-09",
+        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+      },
+      "native_review": {
+        "status": "pending"
+      }
+    }
+  }
+}

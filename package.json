@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "npx serve out"
+    "start": "npx serve out",
+    "zh:check": "node scripts/zh-check.mjs",
+    "zh:list": "node scripts/zh-check.mjs --list"
   },
   "dependencies": {
     "next": "16.5.0",

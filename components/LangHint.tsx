@@ -18,7 +18,7 @@ export default function LangHint({ locale }: { locale: Locale }) {
     setShow(false);
   };
   const other = locale === "ko"
-    ? { href: "/zh-tw/", text: "你是台灣創作者嗎？前往台灣頁面", lang: "zh-Hant-TW" }
+    ? { href: "/zh-tw/", text: "你是台灣創作者嗎？前往中文頁面", lang: "zh-Hant-TW" }
     : { href: "/ko/", text: "한국 브랜드이신가요? 한국어 페이지로 이동", lang: "ko" };
   return (
     <div className="border-b-2 border-ink bg-sun-soft" lang={other.lang}>

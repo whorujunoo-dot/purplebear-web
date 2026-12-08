@@ -36,7 +36,7 @@ export const dict = {
     menuOpen: "開啟選單",
     menuClose: "關閉選單",
     home: "首頁",
-    footerDesc: "Purple Bear 連結韓國品牌與台灣創作者，讓更多人認識好用的韓國產品。",
+    footerDesc: "Purple Bear 連結韓國品牌與台灣創作者，讓更多人認識韓國好物。",
     footerLinks: "網站導覽",
     privacy: { href: "/zh-tw/privacy/", label: "隱私權政策" },
     accent: "sun",
