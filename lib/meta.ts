@@ -36,9 +36,8 @@ export const baseMetadata: Metadata = {
   twitter: twitterLarge,
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || undefined,
-    other: process.env.NEXT_PUBLIC_NAVER_VERIFICATION
-      ? { "naver-site-verification": process.env.NEXT_PUBLIC_NAVER_VERIFICATION }
-      : undefined,
+    // 네이버 서치어드바이저 소유 확인(12/9 등록). 지우면 소유 확인이 풀립니다.
+    other: { "naver-site-verification": process.env.NEXT_PUBLIC_NAVER_VERIFICATION || "28ff697d8bcf3ddfd123725c3b560fade3085772" },
   },
 };
 
