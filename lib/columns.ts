@@ -19,11 +19,30 @@ export type Column = {
   keywords: string[];
   draft?: boolean;
   html: string;
+  /**
+   * 머리말 image: "/columns/파일명.jpg" (선택). public/ 안 파일이어야 하며, 없거나 파일이 없으면 undefined.
+   * 공유 미리보기(og:image)·구조화 데이터 image·목록 카드에 씁니다.
+   */
+  image?: string;
   /** 본문의 "## 자주 묻는 질문" 부분. 없으면 빈 배열. FAQPage 구조화 데이터에 씁니다. */
   faqs: ColumnFaq[];
 };
 
 const dir = path.join(process.cwd(), "content/columns");
+
+const publicDir = path.join(process.cwd(), "public");
+
+/** 머리말 image 값 확인. "/columns/a.jpg" 처럼 / 로 시작하는 public 안 이미지 파일만 받습니다. */
+function columnImage(v: unknown, file: string): string | undefined {
+  if (v == null || v === "") return undefined;
+  const p = String(v).trim();
+  const ok = /^\/[^?#]+\.(jpe?g|png|webp)$/i.test(p) && !p.includes("..");
+  if (!ok || !fs.existsSync(path.join(publicDir, p))) {
+    console.warn(`[칼럼] ${file}: image "${p}" 를 쓸 수 없어 기본 이미지(og-ko.png)를 씁니다. public/ 안의 jpg·png·webp 경로인지 확인하세요.`);
+    return undefined;
+  }
+  return p;
+}
 
 export function getAllColumns(): Column[] {
   if (!fs.existsSync(dir)) return [];
@@ -43,6 +62,7 @@ export function getAllColumns(): Column[] {
         keywords: Array.isArray(data.keywords) ? data.keywords.map(String) : [],
         draft: Boolean(data.draft),
         html: marked.parse(content, { async: false }) as string,
+        image: columnImage(data.image, f),
         faqs: extractFaqs(content),
       };
     })

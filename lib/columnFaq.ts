@@ -23,10 +23,10 @@ function plain(md: string): string {
 const Q_PREFIX = /^(?:Q\s*\d*\s*[.:)]|질문\s*\d*\s*[.:)]?)\s*/i;
 const A_PREFIX = /^(?:A\s*\d*\s*[.:)]|답(?:변)?\s*[.:)])\s*/i;
 
-/** 질문 줄인지: 물음표로 끝나거나, Q./질문 으로 시작하거나, 줄 전체가 굵게. */
-function asQuestion(line: string): string | null {
+/** 질문 줄인지: 물음표로 끝나거나, Q./질문 으로 시작하거나, (allowBold 일 때) 줄 전체가 굵게. */
+function asQuestion(line: string, allowBold = true): string | null {
   const raw = line.trim();
-  const bold = /^(\*\*|__)(.+)\1$/.exec(raw);
+  const bold = allowBold ? /^(\*\*|__)(.+)\1$/.exec(raw) : null;
   const inner = bold ? bold[2].trim() : raw;
   const hasPrefix = Q_PREFIX.test(inner);
   const text = plain(inner.replace(Q_PREFIX, ""));
@@ -42,7 +42,8 @@ const answerText = (md: string) => plain(md.trim().replace(A_PREFIX, ""));
  * 지원하는 쓰기 방식(섞어 써도 됨):
  *   ### 질문?            또는   **질문?**          또는   Q. 질문?
  *   답 문단                     답(바로 다음 줄)          A. 답
- * 질문 다음에 답이 없으면 그 질문은 빠집니다. 다음 h2 제목이 나오면 끝납니다.
+ * ### 제목은 물음표로 끝나거나 Q. 로 시작해야 질문입니다. 그 밖의 제목(### 참고 자료 등)이나
+ * 다음 ## 제목이 나오면 끝납니다. 질문 다음에 답이 없으면 그 질문은 빠집니다.
  */
 export function extractFaqs(markdown: string): ColumnFaq[] {
   const tokens = marked.lexer(markdown);
@@ -66,8 +67,12 @@ export function extractFaqs(markdown: string): ColumnFaq[] {
 
   for (const t of section) {
     if (t.type === "heading") {
+      // ### 제목은 물음표로 끝나거나 Q./질문 으로 시작할 때만 질문.
+      // 그 밖의 제목(예: "### 참고 자료")이 나오면 자주 묻는 질문 부분은 거기서 끝.
+      const q = asQuestion((t as Tokens.Heading).text, false);
       flush();
-      cur = { q: plain((t as Tokens.Heading).text).replace(Q_PREFIX, ""), a: [] };
+      if (!q) break;
+      cur = { q, a: [] };
       continue;
     }
     if (t.type === "paragraph") {

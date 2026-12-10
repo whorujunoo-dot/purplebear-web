@@ -29,7 +29,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: c.description,
     keywords: c.keywords,
     alternates: { canonical: "./" },
-    openGraph: ogFor("ko", { type: "article", title: c.title, description: c.description, publishedTime: c.date, modifiedTime: c.updated ?? c.date }),
+    openGraph: ogFor("ko", {
+      type: "article",
+      title: c.title,
+      description: c.description,
+      publishedTime: c.date,
+      modifiedTime: c.updated ?? c.date,
+      // 칼럼 머리말 image 가 있으면 그 이미지, 없으면 ogFor 기본(og-ko.png)
+      ...(c.image ? { images: [{ url: c.image.replace(/^\//, ""), alt: c.title }] } : {}),
+    }),
   };
 }
 
@@ -45,7 +53,7 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
     datePublished: isoDate(c.date),
     dateModified: isoDate(c.updated ?? c.date),
     inLanguage: "ko-KR",
-    image: `${SITE_URL}/og-ko.png`,
+    image: `${SITE_URL}${c.image ?? "/og-ko.png"}`,
     // 글쓴이는 사람(Person), 발행처는 회사(Organization). 본명 대신 운영자 결정 표기 사용.
     author: {
       "@type": "Person",
