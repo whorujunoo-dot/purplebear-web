@@ -1,14 +1,22 @@
 import Link from "next/link";
 import { columnAuthor } from "@/lib/author";
+import { asset } from "@/lib/site";
 
-/** 칼럼 본문 끝에 붙는 글쓴이 상자. 사진 대신 이름 첫 글자 표시. */
+/** 칼럼 본문 끝에 붙는 글쓴이 상자. 네이버 블로그와 같은 프로필 사진 표시. */
 export default function AuthorBox() {
   return (
     <aside aria-label="글쓴이" className="mt-16 rounded-3xl border-2 border-ink bg-white p-6 md:p-8">
       <div className="flex items-start gap-4 md:gap-5">
-        <span aria-hidden className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-plum text-lg font-bold text-white md:h-14 md:w-14">
-          강
-        </span>
+        {/* 네이버 블로그 프로필과 같은 사진(운영자 결정 12/10). 161px 저해상도 그대로 사용 */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={asset(columnAuthor.photo)}
+          alt={`${columnAuthor.name} 프로필 사진`}
+          width={56}
+          height={56}
+          loading="lazy"
+          className="h-12 w-12 shrink-0 rounded-full border-2 border-ink object-cover md:h-14 md:w-14"
+        />
         <div className="min-w-0">
           <p className="text-sm font-semibold text-ink-3">글쓴이</p>
           <p className="mt-1 text-[19px] font-bold tracking-[-0.02em] md:text-[21px]">{columnAuthor.name}</p>
