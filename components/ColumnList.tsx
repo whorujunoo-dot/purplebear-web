@@ -4,7 +4,7 @@ import { useState } from "react";
 import { columnCategories } from "@/lib/columnCategories";
 import { asset } from "@/lib/site";
 
-type Item = { slug: string; title: string; description: string; date: string; category: string; image?: string };
+type Item = { slug: string; title: string; description: string; date: string; category: string; image?: string; thumb?: string };
 
 export default function ColumnList({ items }: { items: Item[] }) {
   const [cat, setCat] = useState<string>("전체");
@@ -33,28 +33,40 @@ export default function ColumnList({ items }: { items: Item[] }) {
         <ul className="mt-8 divide-y-2 divide-ink border-y-2 border-ink">
           {shown.map((c) => (
             <li key={c.slug}>
-              <Link href={`/ko/columns/${c.slug}/`} className="group grid gap-3 py-8 md:grid-cols-[170px_1fr_auto] md:items-baseline md:gap-10 md:py-10">
-                <span className="text-sm font-black text-plum">{c.category}</span>
-                <span className="flex items-start gap-4 md:gap-6">
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-[22px] font-bold leading-[1.35] tracking-[-0.02em] transition-colors group-hover:text-plum md:text-[28px]">{c.title}</span>
-                    <span className="mt-3 block max-w-2xl leading-relaxed text-ink-2">{c.description}</span>
-                  </span>
-                  {c.image && (
-                    // 칼럼 머리말 image 가 있을 때만 작은 그림. 없으면 예전 모양 그대로.
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={asset(c.image)}
-                      alt=""
-                      loading="lazy"
-                      decoding="async"
-                      width={160}
-                      height={84}
-                      className="mt-1 aspect-[1200/630] w-24 shrink-0 rounded-xl border-2 border-ink object-cover md:w-40"
-                    />
-                  )}
+              <Link
+                href={`/ko/columns/${c.slug}/`}
+                className={`group grid gap-5 py-8 md:gap-10 md:py-10 ${c.thumb ? "md:grid-cols-[240px_1fr]" : c.image ? "md:grid-cols-[240px_1fr]" : ""}`}
+              >
+                {c.thumb ? (
+                  // 1:1 썸네일. 모바일은 글자가 읽히도록 크게(최대 360px), PC는 왼쪽 240px.
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={asset(c.thumb)}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    width={360}
+                    height={360}
+                    className="aspect-square w-full max-w-[360px] rounded-2xl border-2 border-ink object-cover transition-transform group-hover:-translate-y-0.5 md:w-[240px]"
+                  />
+                ) : c.image ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={asset(c.image)}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    width={360}
+                    height={189}
+                    className="aspect-[1200/630] w-full max-w-[360px] rounded-2xl border-2 border-ink object-cover md:w-[240px]"
+                  />
+                ) : null}
+                <span className="min-w-0">
+                  <span className="block text-sm font-black text-plum">{c.category}</span>
+                  <span className="mt-2 block text-[22px] font-bold leading-[1.35] tracking-[-0.02em] transition-colors group-hover:text-plum md:text-[28px]">{c.title}</span>
+                  <span className="mt-3 block max-w-2xl leading-relaxed text-ink-2">{c.description}</span>
+                  <time className="mt-4 block text-sm font-bold text-ink-3" dateTime={c.date}>{c.date}</time>
                 </span>
-                <time className="text-sm font-bold text-ink-3" dateTime={c.date}>{c.date}</time>
               </Link>
             </li>
           ))}

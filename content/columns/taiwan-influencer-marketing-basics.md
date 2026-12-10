@@ -3,6 +3,8 @@ title: "대만 인플루언서 마케팅, 시작 전에 알아둘 5가지"
 description: "대만 소비자에게 한국 제품을 알리려는 브랜드가 인플루언서 마케팅을 시작하기 전에 확인해야 할 언어, 플랫폼, 구매 경로, 품목 규정, 성과 확인 방법을 정리했습니다."
 date: "2026-12-07"
 category: "대만 마케팅 소식"
+image: "/columns/taiwan-influencer-basics-og.jpg"
+thumb: "/columns/taiwan-influencer-basics-thumb-square.jpg"
 keywords: ["대만 인플루언서 마케팅", "대만 진출", "대만 마케팅", "대만 체험단", "번체 중국어"]
 ---
 

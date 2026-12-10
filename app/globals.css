@@ -74,3 +74,8 @@ h1, h2, .font-title { font-family: var(--font-title-ko), var(--font-title-tc), s
 .prose-pb a { color: var(--color-plum); text-decoration: underline; text-underline-offset: 3px; }
 .prose-pb strong { color: var(--color-ink); font-weight: 800; }
 .prose-pb hr { border: 0; border-top: 2px solid var(--color-ink); margin: 2.5rem 0; }
+/* 칼럼 본문 표: 좁은 화면에서는 표만 가로로 밀어 보기(칸이 붙어 숫자가 이어 보이지 않게) */
+.prose-pb table { display: block; width: max-content; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; margin: 0 0 1.5rem; font-size: 0.95rem; line-height: 1.6; }
+.prose-pb th, .prose-pb td { border: 1.5px solid var(--color-ink); padding: 0.55rem 0.8rem; text-align: left; vertical-align: top; }
+.prose-pb th { background: #f1e9f8; color: var(--color-ink); font-weight: 800; white-space: nowrap; }
+.prose-pb td { background: var(--color-paper-2); }
