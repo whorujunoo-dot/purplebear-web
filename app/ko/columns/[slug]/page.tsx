@@ -5,8 +5,14 @@ import { Container } from "@/components/Section";
 import { getAllColumns, getColumn } from "@/lib/columns";
 import { SITE_URL, site } from "@/lib/site";
 import { ogFor } from "@/lib/meta";
+import { columnAuthor, columnAuthorUrl } from "@/lib/author";
+import AuthorBox from "@/components/AuthorBox";
+import { faqJsonLd } from "@/components/FaqList";
 
 export const dynamicParams = false;
+
+/** "2026-12-07" → "2026-12-07T09:00:00+09:00". 구글이 시간대 없는 날짜를 경고로 표시해서 보정(시각은 표기용). */
+const isoDate = (d: string) => (/^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T09:00:00+09:00` : d);
 
 export function generateStaticParams() {
   const cols = getAllColumns();
@@ -23,7 +29,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: c.description,
     keywords: c.keywords,
     alternates: { canonical: "./" },
-    openGraph: ogFor("ko", { type: "article", title: c.title, description: c.description, publishedTime: c.date, modifiedTime: c.updated ?? c.date }),
+    openGraph: ogFor("ko", {
+      type: "article",
+      title: c.title,
+      description: c.description,
+      publishedTime: c.date,
+      modifiedTime: c.updated ?? c.date,
+      // 칼럼 머리말 image 가 있으면 그 이미지, 없으면 ogFor 기본(og-ko.png)
+      ...(c.image ? { images: [{ url: c.image.replace(/^\//, ""), alt: c.title }] } : {}),
+    }),
   };
 }
 
@@ -36,27 +50,39 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
     "@type": "Article",
     headline: c.title,
     description: c.description,
-    datePublished: c.date,
-    dateModified: c.updated ?? c.date,
+    datePublished: isoDate(c.date),
+    dateModified: isoDate(c.updated ?? c.date),
     inLanguage: "ko-KR",
-    author: { "@type": "Organization", name: site.name },
-    publisher: { "@type": "Organization", name: site.name },
+    image: `${SITE_URL}${c.image ?? "/og-ko.png"}`,
+    // 글쓴이는 사람(Person), 발행처는 회사(Organization). 본명 대신 운영자 결정 표기 사용.
+    author: {
+      "@type": "Person",
+      name: columnAuthor.name,
+      jobTitle: columnAuthor.jobTitle,
+      url: columnAuthorUrl,
+      worksFor: { "@type": "Organization", name: site.name, url: `${SITE_URL}/` },
+    },
+    publisher: { "@type": "Organization", name: site.name, url: `${SITE_URL}/`, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon-512.png` } },
     mainEntityOfPage: `${SITE_URL}/ko/columns/${c.slug}/`,
   };
   return (
     <article className="pb-24 pt-12 md:pb-32 md:pt-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      {c.faqs.length > 0 && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(c.faqs)) }} />
+      )}
       <Container className="max-w-[760px]">
         <Link href="/ko/columns/" className="text-sm font-semibold text-ink-3 hover:text-plum">← 칼럼 목록</Link>
         <p className="mt-8 text-sm font-semibold text-plum">{c.category}</p>
         <h1 className="mt-3 text-[clamp(2rem,5vw,3.2rem)] font-bold leading-[1.2]">{c.title}</h1>
         <p className="mt-5 text-lg leading-relaxed text-ink-2">{c.description}</p>
         <p className="mt-6 border-b-2 border-ink pb-8 text-sm text-ink-3">
-          {site.name} · <time dateTime={c.date}>{c.date}</time>
+          <Link href={columnAuthor.path} className="hover:text-plum">{columnAuthor.name}</Link> · <time dateTime={c.date}>{c.date}</time>
           {c.updated && <> · 수정 {c.updated}</>}
         </p>
         <div className="prose-pb mt-10" dangerouslySetInnerHTML={{ __html: c.html }} />
-        <div className="mt-16 rounded-3xl border-2 border-ink bg-sun p-8 md:p-10">
+        <AuthorBox />
+        <div className="mt-8 rounded-3xl border-2 border-ink bg-sun p-8 md:p-10">
           <p className="text-xl font-black tracking-[-0.03em] md:text-2xl">대만 인플루언서 체험, 비용 없이 시작해 보세요.</p>
           <Link href="/ko/contact/" className="mt-5 inline-flex rounded-full border-2 border-ink bg-plum px-6 py-3 font-bold text-white hover:bg-plum-dark">
             무료로 신청하기 →
