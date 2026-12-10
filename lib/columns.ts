@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
-import { marked } from "marked";
+import { marked } from "@/lib/markedSetup";
 import { extractFaqs, type ColumnFaq } from "@/lib/columnFaq";
 
 /**
