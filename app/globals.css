@@ -106,7 +106,12 @@ h1, h2, .font-title { font-family: var(--font-title-ko), var(--font-title-tc), s
   .prose-pb li { margin: 0.9rem 0; }
 }
 
-/* 칼럼 읽은 위치 막대(화면 맨 위 고정) */
-.reading-progress { position: fixed; top: 0; left: 0; right: 0; height: 5px; z-index: 60; background: rgba(94, 42, 110, 0.12); pointer-events: none; }
+/* 칼럼 읽은 위치 막대(메뉴 바로 아래 고정, 위치는 스크립트가 메뉴 높이에 맞춤) */
+.reading-progress { position: fixed; top: 74px; left: 0; right: 0; z-index: 45; pointer-events: none; }
+@media (min-width: 768px) { .reading-progress { top: 90px; } }
+.reading-progress__track { height: 5px; background: rgba(94, 42, 110, 0.12); }
 .reading-progress__bar { height: 100%; background: var(--color-plum); transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.15s linear; will-change: transform; border-radius: 0 3px 3px 0; }
+.reading-progress__label { position: absolute; top: 11px; right: 14px; margin: 0; padding: 4px 11px; border-radius: 999px; background: rgba(255, 255, 255, 0.94); border: 1.5px solid var(--color-plum); color: var(--color-ink-2); font-size: 0.8125rem; line-height: 1.4; font-weight: 600; box-shadow: 0 2px 8px rgba(43, 38, 34, 0.08); font-variant-numeric: tabular-nums; }
+.reading-progress__label strong { color: var(--color-plum); font-weight: 900; }
+@media (min-width: 768px) { .reading-progress__label { right: 24px; font-size: 0.875rem; } }
 @media (prefers-reduced-motion: reduce) { .reading-progress__bar { transition: none; } }
