@@ -5,7 +5,7 @@ import { Container } from "@/components/Section";
 import { getAllColumns, getColumn } from "@/lib/columns";
 import { SITE_URL, site } from "@/lib/site";
 import { ogFor } from "@/lib/meta";
-import { columnAuthor, columnAuthorUrl } from "@/lib/author";
+import { columnAuthor, columnAuthorUrl, columnAuthorImageUrl } from "@/lib/author";
 import AuthorBox from "@/components/AuthorBox";
 import { faqJsonLd } from "@/components/FaqList";
 
@@ -60,6 +60,7 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
       name: columnAuthor.name,
       jobTitle: columnAuthor.jobTitle,
       url: columnAuthorUrl,
+      image: columnAuthorImageUrl,
       worksFor: { "@type": "Organization", name: site.name, url: `${SITE_URL}/` },
     },
     publisher: { "@type": "Organization", name: site.name, url: `${SITE_URL}/`, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon-512.png` } },
