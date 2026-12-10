@@ -24,6 +24,11 @@ export type Column = {
    * 공유 미리보기(og:image)·구조화 데이터 image·목록 카드에 씁니다.
    */
   image?: string;
+  /**
+   * 머리말 thumb: "/columns/파일명.jpg" (선택). 1:1(1080×1080 권장) 칼럼 목록 썸네일.
+   * 없으면 목록에서 image 를 가로형으로 씁니다. 공유 미리보기에는 쓰지 않습니다(그건 image).
+   */
+  thumb?: string;
   /** 본문의 "## 자주 묻는 질문" 부분. 없으면 빈 배열. FAQPage 구조화 데이터에 씁니다. */
   faqs: ColumnFaq[];
 };
@@ -63,6 +68,7 @@ export function getAllColumns(): Column[] {
         draft: Boolean(data.draft),
         html: marked.parse(content, { async: false }) as string,
         image: columnImage(data.image, f),
+        thumb: columnImage(data.thumb, f),
         faqs: extractFaqs(content),
       };
     })

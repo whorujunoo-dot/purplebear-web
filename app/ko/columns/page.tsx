@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function ColumnsPage() {
-  const items = getAllColumns().map(({ slug, title, description, date, category, image }) => ({ slug, title, description, date, category, image }));
+  const items = getAllColumns().map(({ slug, title, description, date, category, image, thumb }) => ({ slug, title, description, date, category, image, thumb }));
   return (
     <>
       <PageHero eyebrow="칼럼" title="대만 마케팅 이야기" desc="대만 마케팅 소식과 마케팅 트렌드를 한국 브랜드의 눈높이로 정리합니다." />

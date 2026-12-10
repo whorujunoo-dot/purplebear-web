@@ -4,6 +4,7 @@ description: "한국 화장품 노크 바디토너의 대만 마케팅 사례입
 date: "2026-12-10"
 category: "대만 마케팅 소식"
 image: "/columns/knock-taiwan-og.jpg"
+thumb: "/columns/knock-taiwan-thumb-square.jpg"
 keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디토너", "대만 진출", "대만 화장품 시장", "대만 화장품 수출", "해외 팝업스토어", "대만 팝업스토어", "신광 미츠코시"]
 ---
 
