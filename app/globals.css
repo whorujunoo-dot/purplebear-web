@@ -63,19 +63,45 @@ h1, h2, .font-title { font-family: var(--font-title-ko), var(--font-title-tc), s
   .animate-marquee { animation: none !important; }
 }
 
-/* 칼럼 본문 */
-.prose-pb { font-size: 1.0625rem; line-height: 1.85; color: var(--color-ink-2); }
-.prose-pb h2 { font-size: 1.6rem; line-height: 1.35; font-weight: 900; color: var(--color-ink); margin: 2.75rem 0 1rem; letter-spacing: -0.03em; }
-.prose-pb h3 { font-size: 1.2rem; font-weight: 800; color: var(--color-ink); margin: 2rem 0 0.75rem; }
-.prose-pb p { margin: 0 0 1.25rem; }
-.prose-pb ul, .prose-pb ol { margin: 0 0 1.25rem 1.25rem; }
+/* 칼럼 본문 (12/10 여백 넓힘: 글자가 붙어 보이지 않게 줄 간격·문단·소제목·이미지·캡션·표 주변을 넉넉히) */
+.prose-pb { font-size: 1.0625rem; line-height: 1.95; color: var(--color-ink-2); word-break: keep-all; overflow-wrap: break-word; }
+.prose-pb h2 { font-size: 1.6rem; line-height: 1.4; font-weight: 900; color: var(--color-ink); margin: 4rem 0 1.5rem; letter-spacing: -0.03em; }
+.prose-pb h3 { font-size: 1.2rem; line-height: 1.5; font-weight: 800; color: var(--color-ink); margin: 2.75rem 0 1rem; }
+.prose-pb h2 + h3 { margin-top: 1.75rem; }
+.prose-pb > :first-child { margin-top: 0; }
+.prose-pb p { margin: 0 0 1.75rem; }
+.prose-pb ul, .prose-pb ol { margin: 0 0 1.75rem 1.25rem; }
 .prose-pb ul { list-style: disc; } .prose-pb ol { list-style: decimal; }
-.prose-pb li { margin: 0.35rem 0; }
+.prose-pb li { margin: 0.7rem 0; }
+.prose-pb li > p { margin-bottom: 0.75rem; }
 .prose-pb a { color: var(--color-plum); text-decoration: underline; text-underline-offset: 3px; }
 .prose-pb strong { color: var(--color-ink); font-weight: 800; }
-.prose-pb hr { border: 0; border-top: 2px solid var(--color-ink); margin: 2.5rem 0; }
+.prose-pb hr { border: 0; border-top: 2px solid var(--color-ink); margin: 3.25rem 0; }
+.prose-pb blockquote { margin: 2rem 0; padding: 0.25rem 0 0.25rem 1rem; border-left: 4px solid #e2d9c9; }
+/* 이미지: 위아래 여백. 마크다운 이미지(문단 안 img)와 figure 모두 */
+.prose-pb img { display: block; max-width: 100%; height: auto; }
+.prose-pb p:has(> img:only-child) { margin: 2.5rem 0 0.75rem; }
+.prose-pb figure { margin-top: 2.75rem !important; margin-bottom: 3rem !important; }
+.prose-pb figcaption { margin-top: 0.75rem !important; line-height: 1.6; }
+/* 회색 출처 캡션(원고의 인라인 margin-top:-0.5rem 이 본문에 붙어 보이지 않게 덮어씀) */
+.prose-pb p[style*="margin-top:-0.5rem"] { margin-top: 0.75rem !important; margin-bottom: 2.75rem; line-height: 1.6; }
+.prose-pb p:has(> img:only-child) + p[style*="margin-top:-0.5rem"] { margin-top: 0 !important; }
 /* 칼럼 본문 표: 좁은 화면에서는 표만 가로로 밀어 보기(칸이 붙어 숫자가 이어 보이지 않게) */
-.prose-pb table { display: block; width: max-content; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; margin: 0 0 1.5rem; font-size: 0.95rem; line-height: 1.6; }
-.prose-pb th, .prose-pb td { border: 1.5px solid var(--color-ink); padding: 0.55rem 0.8rem; text-align: left; vertical-align: top; }
+.prose-pb table { display: block; width: max-content; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; margin: 2.25rem 0 2.25rem; font-size: 0.95rem; line-height: 1.7; }
+.prose-pb th, .prose-pb td { border: 1.5px solid var(--color-ink); padding: 0.75rem 0.9rem; text-align: left; vertical-align: top; }
 .prose-pb th { background: #f1e9f8; color: var(--color-ink); font-weight: 800; white-space: nowrap; }
 .prose-pb td { background: var(--color-paper-2); }
+/* 원고에 직접 쓴 표(감싸는 div 안 table): 표 위아래 여백과 칸 안 여백 */
+.prose-pb div:has(> table) { margin-top: 2.25rem !important; margin-bottom: 2.25rem !important; }
+.prose-pb div:has(> table) > table { margin: 0 !important; line-height: 1.7; }
+.prose-pb div:has(> table) th, .prose-pb div:has(> table) td { padding-top: 0.7rem !important; padding-bottom: 0.7rem !important; }
+.prose-pb div:has(> table) + p[style*="margin-top:-0.5rem"] { margin-top: 0 !important; padding-top: 0.75rem; }
+/* 휴대폰: 좌우 숨 쉴 공간과 제목 크기 */
+@media (max-width: 640px) {
+  .prose-pb { font-size: 1.0625rem; line-height: 2; }
+  .prose-pb h2 { font-size: 1.45rem; margin: 4rem 0 1.5rem; }
+  .prose-pb h3 { font-size: 1.15rem; margin-top: 2.75rem; }
+  .prose-pb p { margin-bottom: 2rem; }
+  .prose-pb ul, .prose-pb ol { margin-bottom: 2rem; }
+  .prose-pb li { margin: 0.9rem 0; }
+}
