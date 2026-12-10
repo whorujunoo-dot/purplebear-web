@@ -1,4 +1,5 @@
-import { marked, type Token, type Tokens } from "marked";
+import type { Token, Tokens } from "marked";
+import { marked } from "@/lib/markedSetup";
 
 export type ColumnFaq = { q: string; a: string };
 
