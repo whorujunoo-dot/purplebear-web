@@ -7,6 +7,7 @@ import { SITE_URL, site } from "@/lib/site";
 import { ogFor } from "@/lib/meta";
 import { columnAuthor, columnAuthorUrl, columnAuthorImageUrl } from "@/lib/author";
 import AuthorBox from "@/components/AuthorBox";
+import ReadingProgress from "@/components/ReadingProgress";
 import { faqJsonLd } from "@/components/FaqList";
 
 export const dynamicParams = false;
@@ -72,6 +73,7 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
       {c.faqs.length > 0 && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(c.faqs)) }} />
       )}
+      <ReadingProgress targetId="column-body" />
       <Container className="max-w-[760px]">
         <Link href="/ko/columns/" className="text-sm font-semibold text-ink-3 hover:text-plum">← 칼럼 목록</Link>
         <p className="mt-8 text-sm font-semibold text-plum">{c.category}</p>
@@ -81,7 +83,7 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
           <Link href={columnAuthor.path} className="hover:text-plum">{columnAuthor.name}</Link> · <time dateTime={c.date}>{c.date}</time>
           {c.updated && <> · 수정 {c.updated}</>}
         </p>
-        <div className="prose-pb mt-10" dangerouslySetInnerHTML={{ __html: c.html }} />
+        <div id="column-body" className="prose-pb mt-10" dangerouslySetInnerHTML={{ __html: c.html }} />
         <AuthorBox />
         <div className="mt-8 rounded-3xl border-2 border-ink bg-sun p-8 md:p-10">
           <p className="text-xl font-black tracking-[-0.03em] md:text-2xl">대만 인플루언서 체험, 비용 없이 시작해 보세요.</p>
