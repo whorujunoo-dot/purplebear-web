@@ -68,6 +68,12 @@ h1, h2, .font-title { font-family: var(--font-title-ko), var(--font-title-tc), s
 .prose-pb h2 { font-size: 1.6rem; line-height: 1.4; font-weight: 900; color: var(--color-ink); margin: 4rem 0 1.5rem; letter-spacing: -0.03em; }
 .prose-pb h3 { font-size: 1.2rem; line-height: 1.5; font-weight: 800; color: var(--color-ink); margin: 2.75rem 0 1rem; }
 .prose-pb h2 + h3 { margin-top: 1.75rem; }
+/* 주제 전환 표시(12/11 사용자: 주제가 바뀌는 곳은 이어 붙지 않게 눈에 보이게): 큰 소제목마다 위에 구분선과 넉넉한 공백 */
+.prose-pb h2 { position: relative; border-top: 2px solid #d8c8e3; padding-top: 3rem; }
+.prose-pb h2::before { content: ""; position: absolute; top: -2px; left: 0; width: 56px; height: 4px; border-radius: 0 0 3px 3px; background: var(--color-plum); }
+.prose-pb > h2:first-child::before { display: none; }
+.prose-pb > h2:first-child { border-top: 0; padding-top: 0; }
+.prose-pb div[aria-hidden="true"][style*="height:1.25rem"] + h2 { margin-top: 2.75rem; }
 .prose-pb > :first-child { margin-top: 0; }
 .prose-pb p { margin: 0 0 1.75rem; }
 .prose-pb ul, .prose-pb ol { margin: 0 0 1.75rem 1.25rem; }
