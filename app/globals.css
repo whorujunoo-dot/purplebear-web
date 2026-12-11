@@ -75,6 +75,11 @@ h1, h2, .font-title { font-family: var(--font-title-ko), var(--font-title-tc), s
 .prose-pb > h2:first-child { border-top: 0; padding-top: 0; }
 .prose-pb div[aria-hidden="true"][style*="height:1.25rem"] + h2 { margin-top: 2.75rem; }
 .prose-pb > :first-child { margin-top: 0; }
+/* 강대표의 해석 상자(12/11 사용자: 정보 전달만이 아니라 대표의 해석이 군데군데 보이게) */
+.prose-pb .pb-insight { margin: 2.75rem 0 3rem; padding: 1.25rem 1.25rem 1.1rem; background: #fdf6dc; border: 1.5px solid #2b2622; border-left: 6px solid var(--color-plum); border-radius: 14px; color: var(--color-ink); }
+.prose-pb .pb-insight-label { font-size: 0.8125rem; font-weight: 900; color: var(--color-plum); letter-spacing: 0.02em; margin: 0 0 0.6rem; }
+.prose-pb .pb-insight p { margin: 0 0 0.9rem; line-height: 1.9; }
+.prose-pb .pb-insight p:last-child { margin-bottom: 0; }
 .prose-pb p { margin: 0 0 1.75rem; }
 .prose-pb ul, .prose-pb ol { margin: 0 0 1.75rem 1.25rem; }
 .prose-pb ul { list-style: disc; } .prose-pb ol { list-style: decimal; }

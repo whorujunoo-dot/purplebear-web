@@ -96,6 +96,8 @@ keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디�
 
 <span style="color:#8b8178;font-size:0.9375rem">팝업 기간은 2027년 1월 3일까지이므로, 지금 숫자로 성패를 판단하기는 이릅니다.</span>
 
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>공식 계정 좋아요 45개와 소비자 후기 좋아요 2,200개의 차이를 저는 <strong>"누가 말하느냐"의 차이</strong>로 봅니다. 같은 제품이라도 브랜드가 말하면 광고로, 대만 소비자가 "교환 선물로 딱 좋다"고 말하면 추천으로 읽힙니다.</p><p>대만에 처음 들어가는 브랜드라면 공식 계정 팔로워를 키우는 데 힘을 먼저 쏟기보다, <strong>현지 사람의 첫 후기를 먼저 만드는 편이 빠르다</strong>고 판단하는 이유입니다.</p></div>
+
 팝업 행사는 아래 세 가지입니다(노크 대만 공식 인스타그램, 2026년 12월 2일, [CTWANT](https://www.ctwant.com/article/509691/)). 대표 제품인 바디 토너 300ml는 950대만달러입니다.
 
 <figure style="margin:2.5rem 0 2.75rem"><img src="/columns/knock-taiwan-popup-event.jpg" alt="노크 대만 팝업 행사 안내 이미지. 행사 세 가지와 기간이 적혀 있다" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid #e2d9c9"><div style="background:#fbf8f2;border:1px solid #e2d9c9;border-left:4px solid #5e2a6e;border-radius:10px;padding:14px 16px;margin:0.75rem 0 0;font-size:0.975rem;line-height:1.75;color:#2b2622"><div style="font-size:0.75rem;font-weight:800;color:#5e2a6e;letter-spacing:0.02em;margin-bottom:6px">한국어 번역</div><strong>행사 1. 개장 첫 주 한정 선물(12월 1~8일)</strong> 금액 상관없이 구매하면 매일 선착순 50명에게 서울 바닐라 바디케어 세트(30ml) 체험용 증정<br><strong>행사 2. 크리스마스 꾸미기(12월 1~31일)</strong> 금액 상관없이 구매하면 병 꾸미기 참여. 999대만달러 이상이면 병에 입히는 작은 스웨터 또는 모자·목도리 세트, 1,500대만달러 이상이면 선물 상자 꾸미기<br><strong>행사 3. 방문 인증 선물(12월 1일~1월 3일)</strong> <strong style="color:#c2412d">구매 없이</strong> 매장 사진을 올리고 공식 인스타그램을 팔로우하거나 LINE 친구를 추가하면 체험 키트(바디 토너 1.5ml 3개) 증정</div><figcaption style="font-size:0.8125rem;color:#8a8079;margin:0.5rem 0 0">출처: 노크 대만 공식 인스타그램</figcaption></figure>
@@ -128,6 +130,8 @@ keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디�
 **셋째, 시기도 맞았습니다.** 12월~1월 초는 선물 수요가 가장 큰 때이고, 가장 멀리 퍼진 후기도 '교환 선물'을 이야기했습니다.
 
 <span style="color:#8b8178;font-size:0.9375rem">이 세 가지는 공개된 사실을 바탕으로 한 해석이며, 브랜드가 직접 밝힌 이유는 아닙니다.</span>
+
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>이 순서에서 제가 가장 배울 점으로 꼽는 것은 <strong>쇼피 공식몰이 팝업 나흘 전에 열렸다</strong>는 사실입니다. 팝업은 사람을 한 번 모으는 행사이고, 다시 사게 만드는 곳은 온라인 판매처입니다.</p><p>판매처 없이 팝업부터 열면 행사 사진은 남아도 재구매는 남기 어렵다고 봅니다. 중소 브랜드라면 노크의 마지막 단계(팝업)가 아니라 <strong>첫 단계(선물하기·온라인몰)를 따라 하는 것</strong>이 현실적입니다.</p></div>
 
 <div style="height:1.25rem" aria-hidden="true"></div>
 
