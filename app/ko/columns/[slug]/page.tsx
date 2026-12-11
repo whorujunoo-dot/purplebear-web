@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: c.title,
     description: c.description,
     keywords: c.keywords,
-    alternates: { canonical: "./" },
+    alternates: { canonical: "./", types: { "application/rss+xml": [{ url: "/ko/columns/rss.xml", title: "퍼플베어 칼럼" }] } },
     openGraph: ogFor("ko", {
       type: "article",
       title: c.title,

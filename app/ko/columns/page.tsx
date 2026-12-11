@@ -6,7 +6,7 @@ import { getAllColumns } from "@/lib/columns";
 export const metadata: Metadata = {
   title: "칼럼 | 대만 마케팅 소식과 마케팅 트렌드",
   description: "대만 인플루언서 마케팅, 대만 소비자 트렌드, 대만 진출 준비에 필요한 정보를 정리합니다.",
-  alternates: { canonical: "./" },
+  alternates: { canonical: "./", types: { "application/rss+xml": [{ url: "/ko/columns/rss.xml", title: "퍼플베어 칼럼" }] } },
 };
 
 export default function ColumnsPage() {

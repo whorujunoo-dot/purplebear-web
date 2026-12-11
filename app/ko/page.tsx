@@ -13,7 +13,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: "퍼플베어 코퍼레이션 | 대만 인플루언서 마케팅 에이전시" },
   description: site.description,
-  alternates: { canonical: "./" },
+  alternates: { canonical: "./", types: { "application/rss+xml": [{ url: "/ko/columns/rss.xml", title: "퍼플베어 칼럼" }] } },
 };
 
 const btnPlum =
