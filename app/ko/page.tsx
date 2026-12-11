@@ -47,13 +47,11 @@ export default function KoHome() {
             </Reveal>
             <Reveal delay={160}>
               <p className="mt-7 max-w-[34rem] text-[17px] leading-[1.75] text-white/80 md:text-[19px]">
-                퍼플베어는 대만 현지 인플루언서를 직접 모집하고 관리해, 한국 브랜드의 제품을 체험하고 대만 소비자에게 소개하게 합니다.{" "}
-                <strong className="font-bold text-white">이번 모집은 비용 없이 참여할 수 있습니다.</strong>
-              </p>
+                퍼플베어는 대만 현지 인플루언서를 직접 모집하고 관리해, 한국 브랜드의 제품을 체험하고 대만 소비자에게 소개하게 합니다.              </p>
             </Reveal>
             <Reveal delay={240} className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link href="/ko/contact/" className="group inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink bg-sun px-7 py-4 text-base font-bold text-ink transition-transform hover:-translate-y-0.5">
-                무료로 신청하기 <span className="transition-transform group-hover:translate-x-1" aria-hidden>→</span>
+                상담 신청하기 <span className="transition-transform group-hover:translate-x-1" aria-hidden>→</span>
               </Link>
               <a href="#process" className="inline-flex items-center justify-center rounded-full border-2 border-white px-7 py-4 text-base font-bold transition-colors hover:bg-white hover:text-plum">
                 진행 과정 보기
@@ -73,7 +71,7 @@ export default function KoHome() {
         <Container className="px-0 md:px-8">
           <div className="grid border-x-0 border-b-2 border-ink sm:grid-cols-3 md:border-x-2">
             {[
-              { k: "0원", v: "브랜드 참여 비용" },
+              { k: "2021년부터", v: "운영자 대만 거주" },
               { k: "대만 현지", v: "인플루언서 모집·관리" },
               { k: "5단계", v: "신청부터 결과 보고까지" },
             ].map((s, i) => (
@@ -134,23 +132,10 @@ export default function KoHome() {
               <p className="mt-5 max-w-sm text-[16px] leading-[1.75] text-ink-2 md:text-[17px]">
                 브랜드가 준비할 것은 체험용 제품과 제품 소개 자료뿐입니다. 발송 방법은 상담 때 함께 정합니다.
               </p>
-              <Link href="/ko/contact/" className={`${btnPlum} mt-8`}>무료로 신청하기 <span aria-hidden>→</span></Link>
+              <Link href="/ko/contact/" className={`${btnPlum} mt-8`}>상담 신청하기 <span aria-hidden>→</span></Link>
             </Reveal>
           </div>
           <ProcessSteps steps={steps} />
-        </Container>
-      </section>
-
-      {/* 왜 무료인가 */}
-      <section className="border-y-2 border-ink bg-plum-soft py-16 md:py-24">
-        <Container>
-          <Reveal>
-            <p className="text-[14px] font-bold tracking-[0.04em]">왜 무료인가요?</p>
-            <p className="mt-5 max-w-4xl font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">
-              퍼플베어는 이제 막 출발한 에이전시입니다. 함께하는 브랜드와 실제 사례를 만들기 위해, 이번 모집은 비용을 받지 않습니다.
-            </p>
-            <p className="mt-6 max-w-2xl text-[16px] leading-[1.75] text-ink-2">결과를 사례로 소개할 때는 반드시 브랜드의 동의를 먼저 받습니다.</p>
-          </Reveal>
         </Container>
       </section>
 
@@ -200,11 +185,11 @@ export default function KoHome() {
         <Container>
           <Reveal className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
             <div>
-              <H2 className="max-w-3xl">대만 소비자의 첫 반응,<br />비용 없이 확인해 보세요.</H2>
+              <H2 className="max-w-3xl">대만 소비자의 첫 반응,<br />먼저 확인해 보세요.</H2>
               <p className="mt-5 max-w-md text-[17px] leading-[1.75] text-white/80">양식 작성은 1분이면 끝납니다. 확인 후 남겨 주신 연락처로 연락드립니다.</p>
             </div>
             <Link href="/ko/contact/" className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border-2 border-ink bg-sun px-8 py-4 text-[17px] font-bold text-ink transition-transform hover:-translate-y-0.5 md:self-auto">
-              무료로 신청하기 <span aria-hidden>→</span>
+              상담 신청하기 <span aria-hidden>→</span>
             </Link>
           </Reveal>
         </Container>

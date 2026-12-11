@@ -86,9 +86,9 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
         <div id="column-body" className="prose-pb mt-10" dangerouslySetInnerHTML={{ __html: c.html }} />
         <AuthorBox />
         <div className="mt-8 rounded-3xl border-2 border-ink bg-sun p-8 md:p-10">
-          <p className="text-xl font-black tracking-[-0.03em] md:text-2xl">대만 인플루언서 체험, 비용 없이 시작해 보세요.</p>
+          <p className="text-xl font-black tracking-[-0.03em] md:text-2xl">대만 인플루언서 체험, 지금 상담해 보세요.</p>
           <Link href="/ko/contact/" className="mt-5 inline-flex rounded-full border-2 border-ink bg-plum px-6 py-3 font-bold text-white hover:bg-plum-dark">
-            무료로 신청하기 →
+            상담 신청하기 →
           </Link>
         </div>
       </Container>

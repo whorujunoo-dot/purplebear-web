@@ -154,7 +154,7 @@ export default function ContactForm() {
         disabled={status === "sending"}
         className="w-full rounded-full border-2 border-ink bg-plum py-4 text-lg font-bold text-white transition-all duration-300 hover:bg-plum-dark disabled:opacity-60 md:w-auto md:px-12"
       >
-        {status === "sending" ? "보내는 중…" : "무료로 신청하기"}
+        {status === "sending" ? "보내는 중…" : "상담 신청하기"}
       </button>
     </form>
   );

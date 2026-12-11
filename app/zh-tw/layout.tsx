@@ -8,8 +8,8 @@ import LangHint from "@/components/LangHint";
 
 export const metadata: Metadata = {
   ...baseMetadata,
-  title: { default: "Purple Bear｜韓國品牌免費體驗 創作者招募", template: "%s｜Purple Bear" },
-  description: "Purple Bear 招募台灣創作者，免費體驗韓國品牌產品，用你的風格分享真實心得。",
+  title: { default: "Purple Bear｜韓國品牌體驗 創作者招募", template: "%s｜Purple Bear" },
+  description: "Purple Bear 招募台灣創作者體驗韓國品牌產品，用你的風格分享真實心得。",
   openGraph: ogFor("zh-tw"),
 };
 

@@ -4,7 +4,7 @@ import { Container, PageHero } from "@/components/Section";
 
 export const metadata: Metadata = {
   title: "創作者報名",
-  description: "報名 Purple Bear 韓國品牌免費體驗。有適合你的合作時，我們會主動與你聯繫。",
+  description: "報名參加 Purple Bear 的韓國品牌體驗。有適合你的合作時，我們會主動與你聯繫。",
   alternates: { canonical: "./" },
 };
 

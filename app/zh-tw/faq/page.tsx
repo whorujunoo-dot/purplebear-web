@@ -6,7 +6,7 @@ import { twFaqs } from "@/lib/twContent";
 
 export const metadata: Metadata = {
   title: "常見問題",
-  description: "關於 Purple Bear 韓國品牌體驗：費用、粉絲人數、發文次數、酬勞等常見問題。",
+  description: "關於 Purple Bear 韓國品牌體驗：粉絲人數、發文次數、酬勞等常見問題。",
   alternates: { canonical: "./" },
 };
 

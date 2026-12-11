@@ -1,6 +1,6 @@
 import Redirect from "@/components/Redirect";
 
-// 스레드 프로필 링크용 짧은 주소: purplebearcorp.com/t → 무료 칼럼 모음(유입 표시 포함)
+// 스레드 프로필 링크용 짧은 주소: purplebearcorp.com/t → 칼럼 모음(유입 표시 포함)
 export default function ThreadsShortLink() {
   return (
     <Redirect

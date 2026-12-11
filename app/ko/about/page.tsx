@@ -54,7 +54,7 @@ export default function AboutPage() {
         <Container>
           <p className="font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">대만 진출, 첫걸음을 함께하겠습니다.</p>
           <Link href="/ko/contact/" className="mt-8 inline-flex rounded-full border-2 border-ink bg-plum px-7 py-4 font-bold text-white hover:bg-plum-dark">
-            무료로 신청하기 →
+            상담 신청하기 →
           </Link>
         </Container>
       </section>

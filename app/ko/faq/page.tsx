@@ -6,7 +6,7 @@ import { faqs } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "자주 묻는 질문",
-  description: "퍼플베어 대만 인플루언서 체험 서비스의 비용, 참여 가능한 제품, 진행 일정, 결과 보고에 대한 질문과 답변입니다.",
+  description: "퍼플베어 대만 인플루언서 체험 서비스의 참여 가능한 제품, 진행 일정, 결과 보고에 대한 질문과 답변입니다.",
   alternates: { canonical: "./" },
 };
 

@@ -11,50 +11,50 @@
       }
     },
     "app/zh-tw/apply/page.tsx": {
-      "hash": "7458c1c60ee4df92",
+      "hash": "768ce3dfc293b63b",
       "ai_review": {
-        "date": "2026-12-08",
-        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+        "date": "2026-12-11",
+        "report": "docs/zh-review/reports/2026-12-11-remove-free-and-first.md"
       },
       "native_review": {
         "status": "pending"
       }
     },
     "app/zh-tw/faq/page.tsx": {
-      "hash": "e8550c9eeceaa234",
+      "hash": "eda29c959a1d3d66",
       "ai_review": {
-        "date": "2026-12-08",
-        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+        "date": "2026-12-11",
+        "report": "docs/zh-review/reports/2026-12-11-remove-free-and-first.md"
       },
       "native_review": {
         "status": "pending"
       }
     },
     "app/zh-tw/layout.tsx": {
-      "hash": "8d04965042c6e900",
+      "hash": "4ca816d7d2af1cf3",
       "ai_review": {
-        "date": "2026-12-08",
-        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+        "date": "2026-12-11",
+        "report": "docs/zh-review/reports/2026-12-11-remove-free-and-first.md"
       },
       "native_review": {
         "status": "pending"
       }
     },
     "app/zh-tw/page.tsx": {
-      "hash": "4bd7e8a709028970",
+      "hash": "071592251cdfd335",
       "ai_review": {
-        "date": "2026-12-08",
-        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+        "date": "2026-12-11",
+        "report": "docs/zh-review/reports/2026-12-11-remove-free-and-first.md"
       },
       "native_review": {
         "status": "pending"
       }
     },
     "app/zh-tw/reviews/page.tsx": {
-      "hash": "eecf1c2a5446e433",
+      "hash": "114068f73d6ac09a",
       "ai_review": {
-        "date": "2026-12-08",
-        "report": "docs/zh-review/reports/2026-12-08-zh-tw-first-review.md"
+        "date": "2026-12-11",
+        "report": "docs/zh-review/reports/2026-12-11-remove-free-and-first.md"
       },
       "native_review": {
         "status": "pending"
@@ -111,10 +111,10 @@
       }
     },
     "lib/twContent.ts": {
-      "hash": "cb09ae2d3f812404",
+      "hash": "bfff2911160b7cb1",
       "ai_review": {
-        "date": "2026-12-09",
-        "report": "docs/zh-review/reports/2026-12-09-retention-and-disclosure.md"
+        "date": "2026-12-11",
+        "report": "docs/zh-review/reports/2026-12-11-remove-free-and-first.md"
       },
       "native_review": {
         "status": "pending"
@@ -131,10 +131,10 @@
       }
     },
     "app/(main)/page.tsx": {
-      "hash": "77aee0092c495859",
+      "hash": "d36da7b56d43297e",
       "ai_review": {
-        "date": "2026-12-09",
-        "report": "docs/zh-review/reports/2026-12-09-privacy-and-merge.md"
+        "date": "2026-12-11",
+        "report": "docs/zh-review/reports/2026-12-11-remove-free-and-first.md"
       },
       "native_review": {
         "status": "pending"
