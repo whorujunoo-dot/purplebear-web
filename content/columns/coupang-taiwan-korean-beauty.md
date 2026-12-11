@@ -40,7 +40,7 @@ keywords: ["대만 쿠팡", "쿠팡 대만", "대만 쿠팡 입점", "대만 쿠
 
 <p style="font-size:0.8125rem;color:#8a8079;margin-top:-0.5rem">출처: 대만 수위시대</p>
 
-이번 기사에서 확인되는 숫자는 아래와 같습니다.
+이번 기사에서 확인되는 데이터는 아래와 같습니다.
 
 <div><table style="display:table;width:100%;table-layout:auto;border-collapse:collapse;font-size:0.875rem;margin:0 0 1.25rem"><thead><tr><th style="text-align:left;padding:8px 6px;border-bottom:2px solid #2B2622;font-weight:800;white-space:normal;word-break:keep-all">항목</th><th style="text-align:left;padding:8px 6px;border-bottom:2px solid #2B2622;font-weight:800;white-space:normal;word-break:keep-all">내용</th></tr></thead><tbody><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">한국 뷰티 협력 브랜드</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all"><strong>9월 50곳 → 12월 100곳 이상</strong></td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">기사에 이름이 나온 브랜드</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">이니스프리, 메디필, 누니, 오비지, 롬앤, 토리든, 토니모리, 파파레서피, 로벡틴, 아비브(10곳)</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">11월 대형 할인 기간</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">뷰티 분야 하루 조회수 평소의 최대 3배</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">배송</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">빠르면 다음 날, 일부 지역 유료 회원은 다음 날 오전 7시 전</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">유료 회원비</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">한 달 59대만달러(약 2,400원)</td></tr></tbody></table></div>
 
@@ -48,7 +48,7 @@ keywords: ["대만 쿠팡", "쿠팡 대만", "대만 쿠팡 입점", "대만 쿠
 
 ![대만 쿠팡 한국 뷰티 협력 브랜드, 2026년 9월 50곳에서 12월 100곳 이상으로 석 달 만에 두 배](/columns/coupang-tw-kbeauty-brands-chart.gif)
 
-<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>저는 '100곳'보다 <strong>'석 달'</strong>에 더 눈이 갔습니다. 쇼핑몰이 한 분야 브랜드를 석 달 만에 두 배로 늘린다는 건, 그 분야에서 이미 사겠다는 손님을 봤다는 뜻으로 봅니다.</p><p>다르게 말하면, 대만 쿠팡 안에서 한국 화장품 자리는 지금 빠르게 차고 있습니다. 들어갈지 고민하는 브랜드라면 <strong>자리가 더 차기 전에 우리 이름을 대만 소비자에게 알릴 방법</strong>부터 함께 고민해야 한다고 봅니다.</p></div>
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>저는 100곳이라는 규모보다 <strong>석 달이라는 기간</strong>에 더 눈이 갔습니다. 쇼핑몰이 한 분야 브랜드를 석 달 만에 두 배로 늘린다는 건, 그 분야에서 이미 사겠다는 손님을 봤다는 뜻으로 봅니다.</p><p>다르게 말하면, 대만 쿠팡 안에서 한국 화장품 자리는 지금 빠르게 차고 있습니다. 들어갈지 고민하는 브랜드라면 <strong>자리가 더 차기 전에 우리 이름을 대만 소비자에게 알릴 방법</strong>부터 함께 고민해야 한다고 봅니다.</p></div>
 
 ## 2. 쿠팡은 왜 '정품'부터 내세울까
 
