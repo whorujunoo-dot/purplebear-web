@@ -8,8 +8,8 @@ import { Container, Eyebrow, H2 } from "@/components/Section";
 import { twBenefits, twWho, twSteps, twFaqs, twMarquee } from "@/lib/twContent";
 
 export const metadata: Metadata = {
-  title: { absolute: "Purple Bear｜韓國品牌免費體驗 創作者招募" },
-  description: "Purple Bear 招募台灣 Instagram、Threads 創作者，免費體驗韓國品牌產品，用你的風格分享真實心得。",
+  title: { absolute: "Purple Bear｜韓國品牌體驗 創作者招募" },
+  description: "Purple Bear 招募台灣 Instagram、Threads 創作者體驗韓國品牌產品，用你的風格分享真實心得。",
   alternates: { canonical: "./" },
 };
 
@@ -21,7 +21,7 @@ export default function TwHome() {
           <div>
             <Reveal>
               <p className="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-paper-2 px-3.5 py-1.5 text-[14px] font-bold">
-                <span className="h-2 w-2 rounded-full bg-red" /> 第一批創作者招募中
+                <span className="h-2 w-2 rounded-full bg-red" /> 創作者招募中
               </p>
             </Reveal>
             <Reveal delay={80}>
@@ -33,7 +33,7 @@ export default function TwHome() {
             </Reveal>
             <Reveal delay={160}>
               <p className="mt-7 max-w-xl text-lg leading-relaxed text-ink-2 md:text-xl">
-                Purple Bear 連結韓國品牌與台灣創作者。免費體驗韓國品牌的產品，用你的風格分享真實的使用心得。
+                Purple Bear 連結韓國品牌與台灣創作者。先用過品牌的產品，再用你的風格寫下使用心得。
               </p>
             </Reveal>
             <Reveal delay={240} className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -65,7 +65,7 @@ export default function TwHome() {
         <Container>
           <Reveal>
             <Eyebrow>創作者可以得到什麼</Eyebrow>
-            <H2 className="mt-4 max-w-3xl">不用花錢，也能認識好用的韓國品牌。</H2>
+            <H2 className="mt-4 max-w-3xl">親自體驗韓國品牌，也累積自己的合作作品。</H2>
           </Reveal>
           <div className="mt-12 border-b-2 border-ink">
             {twBenefits.map((b, i) => (

@@ -12,7 +12,7 @@ export const dict = {
       { href: "/ko/faq/", label: "질문" },
       { href: "/ko/reviews/", label: "후기" },
     ],
-    cta: { href: "/ko/contact/", label: "무료 신청하기" },
+    cta: { href: "/ko/contact/", label: "상담 신청하기" },
     switchTo: { href: "/zh-tw/", label: "繁中" },
     menuOpen: "메뉴 열기",
     menuClose: "메뉴 닫기",

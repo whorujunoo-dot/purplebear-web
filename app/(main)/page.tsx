@@ -6,7 +6,7 @@ import { Container } from "@/components/Section";
 
 export const metadata: Metadata = {
   title: { absolute: "퍼플베어 코퍼레이션 | 한국 브랜드 × 대만 인플루언서" },
-  description: "한국 브랜드에는 대만 인플루언서 체험 마케팅을, 대만 창작자에게는 한국 브랜드 무료 체험을 연결하는 퍼플베어 코퍼레이션(Purple Bear). 台灣創作者：免費體驗韓國品牌。",
+  description: "한국 브랜드에는 대만 인플루언서 체험 마케팅을, 대만 창작자에게는 한국 브랜드 제품 체험을 연결하는 퍼플베어 코퍼레이션(Purple Bear). 台灣創作者：體驗韓國品牌。",
   alternates: { canonical: "./" },
 };
 
@@ -34,7 +34,7 @@ export default function Gate() {
             <span className="rounded-full border-2 border-white px-6 py-3 font-bold transition-colors group-hover:bg-white group-hover:text-plum">
               한국 페이지로
             </span>
-            <span className="text-[15px] text-white/75">대만 인플루언서 체험 · 참여 비용 0원</span>
+            <span className="text-[15px] text-white/75">대만 인플루언서 체험 마케팅</span>
           </span>
         </Link>
         <Link
@@ -52,7 +52,7 @@ export default function Gate() {
             <span className="rounded-full border-2 border-ink px-6 py-3 font-bold transition-colors group-hover:bg-ink group-hover:text-sun">
               前往中文頁面
             </span>
-            <span className="text-[15px] text-ink-2">免費體驗韓國品牌 · 創作者招募中</span>
+            <span className="text-[15px] text-ink-2">體驗韓國品牌產品 · 創作者招募中</span>
           </span>
         </Link>
       </div>

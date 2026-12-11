@@ -18,15 +18,15 @@ export default function ReviewsPage() {
         <Container>
           {reviews.length === 0 ? (
             <Reveal className="rounded-[2rem] border-2 border-dashed border-ink bg-white px-7 py-16 text-center md:py-24">
-              <p className="text-sm font-semibold text-plum">첫 후기를 준비하고 있습니다</p>
+              <p className="text-sm font-semibold text-plum">후기를 준비하고 있습니다</p>
               <p className="mx-auto mt-4 max-w-xl font-title text-[clamp(1.6rem,3.4vw,2.5rem)] font-bold leading-[1.35]">
-                지금 신청하시는 브랜드가 퍼플베어의 첫 번째 사례가 됩니다.
+                대만 소비자의 반응, 브랜드의 목소리로 전하겠습니다.
               </p>
               <p className="mx-auto mt-4 max-w-md leading-relaxed text-ink-2">
-                체험이 끝나면 결과와 브랜드의 이야기를 이곳에 소개합니다. 꾸며 낸 후기는 올리지 않습니다.
+                체험이 끝난 브랜드의 결과와 이야기를 브랜드의 동의를 받아 이곳에 소개합니다. 꾸며 낸 후기는 올리지 않습니다.
               </p>
               <Link href="/ko/contact/" className="mt-8 inline-flex rounded-full border-2 border-ink bg-plum px-7 py-4 font-bold text-white hover:bg-plum-dark">
-                첫 사례 브랜드로 신청하기 →
+                상담 신청하기 →
               </Link>
             </Reveal>
           ) : (
