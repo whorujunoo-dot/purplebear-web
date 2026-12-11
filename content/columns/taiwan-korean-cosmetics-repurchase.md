@@ -2,6 +2,7 @@
 title: "대만에서도 파는 한국 화장품, 대만 소비자는 왜 굳이 한국 갈 때 쟁여 올까"
 description: "가입자 1,000만 명이 넘는 대만 커뮤니티 디카드의 뷰티 게시판에서 조회 4만을 넘긴 '계속 다시 쓰는 화장품' 글을 분석했습니다. 한국 제품 3개는 모두 한국에서 사 온 것이었습니다. 한국 중소 화장품 브랜드가 대만 진출 전에 확인할 재구매 신호를 정리했습니다."
 date: "2026-12-11"
+time: "12:10"
 category: "대만 마케팅 소식"
 image: "/columns/tw-kbeauty-repurchase-og.jpg"
 thumb: "/columns/tw-kbeauty-repurchase-thumb-square.jpg"

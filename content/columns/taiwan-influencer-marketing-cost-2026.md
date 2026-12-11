@@ -2,6 +2,7 @@
 title: "대만 인플루언서 마케팅 비용, 견적서에서 돈 새는 곳 5가지"
 description: "대만 마케팅 회사가 공개한 가격표로 보면 대만 인플루언서 마케팅 비용은 한 건에 약 12만 원부터 2,400만 원까지 벌어집니다. 견적서에서 돈이 새는 5곳과 대만 광고 통계, 대만 소비자 반응을 근거로 상담 전에 확인할 것을 정리했습니다."
 date: "2026-12-11"
+time: "21:45"
 category: "대만 마케팅 소식"
 image: "/columns/kol-agency-og.jpg"
 thumb: "/columns/kol-agency-thumb-square.jpg"

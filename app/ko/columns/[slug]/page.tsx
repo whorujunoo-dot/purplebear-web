@@ -14,7 +14,7 @@ import { faqJsonLd } from "@/components/FaqList";
 export const dynamicParams = false;
 
 /** "2026-12-07" → "2026-12-07T09:00:00+09:00". 구글이 시간대 없는 날짜를 경고로 표시해서 보정(시각은 표기용). */
-const isoDate = (d: string) => (/^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T09:00:00+09:00` : d);
+const isoDate = (d: string, t = "09:00") => (/^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T${t}:00+09:00` : d);
 
 export function generateStaticParams() {
   const cols = getAllColumns();
@@ -35,8 +35,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       type: "article",
       title: c.title,
       description: c.description,
-      publishedTime: c.date,
-      modifiedTime: c.updated ?? c.date,
+      publishedTime: isoDate(c.date, c.time),
+      modifiedTime: c.updated && c.updated !== c.date ? isoDate(c.updated) : isoDate(c.date, c.time),
       // 칼럼 머리말 image 가 있으면 그 이미지, 없으면 ogFor 기본(og-ko.png)
       ...(c.image ? { images: [{ url: c.image.replace(/^\//, ""), alt: c.title }] } : {}),
     }),
@@ -52,8 +52,8 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
     "@type": "Article",
     headline: c.title,
     description: c.description,
-    datePublished: isoDate(c.date),
-    dateModified: isoDate(c.updated ?? c.date),
+    datePublished: isoDate(c.date, c.time),
+    dateModified: c.updated && c.updated !== c.date ? isoDate(c.updated) : isoDate(c.date, c.time),
     inLanguage: "ko-KR",
     image: `${SITE_URL}${c.image ?? "/og-ko.png"}`,
     // 글쓴이는 사람(Person), 발행처는 회사(Organization). 본명 대신 운영자 결정 표기 사용.

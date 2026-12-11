@@ -2,6 +2,7 @@
 title: "대만 쿠팡 한국 화장품 100곳 돌파, 이제 입점만으로 팔릴까"
 description: "쿠팡 대만의 한국 화장품 협력 브랜드가 2026년 9월 50곳에서 12월 100곳을 넘었습니다. 대만 기사와 디카드·스레드 반응을 근거로, 쿠팡이 할인보다 정품을 앞세우는 이유와 한국 중소 화장품 브랜드가 입점 전에 확인할 점을 정리했습니다."
 date: "2026-12-11"
+time: "16:59"
 category: "대만 마케팅 소식"
 image: "/columns/coupang-tw-kbeauty-og.jpg"
 thumb: "/columns/coupang-tw-kbeauty-thumb-square.jpg"

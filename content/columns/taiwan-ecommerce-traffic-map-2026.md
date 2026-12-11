@@ -2,6 +2,7 @@
 title: "2026 상반기 대만 이커머스 유입 지도: 쿠팡 방문 108% 늘 때 1위 쇼피는 줄었다"
 description: "대만 미래유통연구소의 2026년 상반기 쇼핑몰 방문 집계에서 쿠팡 대만은 1년 새 108% 늘어 4위가 됐고, 1위 쇼피는 9.7% 줄었습니다. 대만 온라인 판매자 수와 매출, 품목 변화, 디카드·스레드 반응을 근거로 한국 브랜드가 대만 쇼핑몰을 고를 때 볼 점을 정리했습니다."
 date: "2026-12-11"
+time: "21:38"
 category: "대만 마케팅 소식"
 image: "/columns/tw-ecommerce-map-og.jpg"
 thumb: "/columns/tw-ecommerce-map-thumb-square.jpg"

@@ -2,6 +2,7 @@
 title: "대만 마케팅 사례: 공식 계정 좋아요 45개, 소비자 후기 좋아요 2,200개"
 description: "한국 화장품 노크 바디토너의 대만 마케팅 사례입니다. 선물하기, 쇼피, 백화점 팝업으로 이어진 진출 순서와 개장 9일 차 현지 반응을 정리하고, 대만 진출을 준비하는 브랜드가 참고할 점을 담았습니다."
 date: "2026-12-10"
+time: "15:40"
 category: "대만 마케팅 소식"
 image: "/columns/knock-taiwan-og.jpg"
 thumb: "/columns/knock-taiwan-thumb-square.jpg"

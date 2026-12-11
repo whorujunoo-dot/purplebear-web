@@ -2,6 +2,7 @@
 title: "무센트는 어떻게 대만 진출 석 달 만에 매장 3곳을 열었을까"
 description: "한국 패션 브랜드 무센트가 2026년 9월 타이베이 1호점에 이어 12월 1일 가오슝 3호점을 열었습니다. 대만 기사와 구글 검색, 인스타그램 반응을 근거로 무센트의 대만 진출 순서와 한국 중소 패션 브랜드가 가져갈 점을 정리했습니다."
 date: "2026-12-11"
+time: "18:26"
 category: "대만 마케팅 소식"
 image: "/columns/mucent-tw-og.jpg"
 thumb: "/columns/mucent-tw-thumb-square.jpg"
