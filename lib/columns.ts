@@ -14,6 +14,11 @@ export type Column = {
   title: string;
   description: string;
   date: string;
+  /**
+   * 머리말 time: "HH:MM" (한국 시간, 24시간제). 실제 발행 시각. 같은 날 칼럼이 여러 개일 때
+   * 목록·"함께 읽으면 좋은 글"·첫 화면이 이 시각까지 따져 최신 글을 먼저 보여 줍니다.
+   */
+  time?: string;
   updated?: string;
   category: string;
   keywords: string[];
@@ -54,9 +59,23 @@ function columnImage(v: unknown, file: string): string | undefined {
   return p;
 }
 
+/** 머리말 time 확인. "HH:MM"(00:00~23:59)만 받습니다. */
+function columnTime(v: unknown, file: string): string | undefined {
+  if (v == null || v === "") return undefined;
+  const t = String(v).trim();
+  if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(t)) {
+    console.warn(`[칼럼] ${file}: time "${t}" 형식이 틀렸습니다. "21:45" 처럼 따옴표 안에 한국 시간 HH:MM 으로 적으세요.`);
+    return undefined;
+  }
+  return t;
+}
+
+/** 발행 순서 비교용 값. 날짜 + 시각(없으면 00:00). */
+export const publishKey = (c: { date: string; time?: string }) => `${c.date} ${c.time ?? "00:00"}`;
+
 export function getAllColumns(): Column[] {
   if (!fs.existsSync(dir)) return [];
-  return fs
+  const list = fs
     .readdirSync(dir)
     .filter((f) => f.endsWith(".md"))
     .map((f) => {
@@ -67,6 +86,7 @@ export function getAllColumns(): Column[] {
         title: String(data.title ?? ""),
         description: String(data.description ?? ""),
         date: String(data.date ?? ""),
+        time: columnTime(data.time, f),
         updated: data.updated ? String(data.updated) : undefined,
         category: String(data.category ?? "칼럼"),
         keywords: Array.isArray(data.keywords) ? data.keywords.map(String) : [],
@@ -79,7 +99,15 @@ export function getAllColumns(): Column[] {
       };
     })
     .filter((c) => !c.draft)
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+    // 최신 발행 먼저. 날짜·시각이 같으면 주소 순으로 고정해 빌드마다 순서가 바뀌지 않게 합니다.
+    .sort((a, b) => publishKey(b).localeCompare(publishKey(a)) || a.slug.localeCompare(b.slug));
+  const seen = new Map<string, string>();
+  for (const c of list) {
+    const k = publishKey(c);
+    if (seen.has(k)) console.warn(`[칼럼] ${seen.get(k)} 와 ${c.slug} 의 발행 날짜·시각이 같습니다. 머리말 time 을 실제 발행 시각으로 적으세요.`);
+    else seen.set(k, c.slug);
+  }
+  return list;
 }
 
 export function getColumn(slug: string) {

@@ -36,12 +36,13 @@ const cols = fs.existsSync(DIR)
           title: oneLine(data.title),
           description: oneLine(data.description),
           date: String(data.date ?? ""),
+          time: /^([01]\d|2[0-3]):[0-5]\d$/.test(String(data.time ?? "").trim()) ? String(data.time).trim() : "00:00",
           category: oneLine(data.category ?? "칼럼"),
           draft: Boolean(data.draft),
         };
       })
       .filter((c) => !c.draft && c.title)
-      .sort((a, b) => (a.date < b.date ? 1 : -1))
+      .sort((a, b) => `${b.date} ${b.time}`.localeCompare(`${a.date} ${a.time}`) || a.slug.localeCompare(b.slug))
   : [];
 
 let text = fs.readFileSync(SRC, "utf8").replace(/\s+$/, "") + "\n";

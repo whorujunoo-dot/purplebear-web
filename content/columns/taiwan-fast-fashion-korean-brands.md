@@ -2,6 +2,7 @@
 title: "대만 패션 시장, H&M은 시먼딩 매장을 닫고 한국 브랜드는 매장을 늘린 이유"
 description: "H&M 대만 시먼딩 매장 폐점과 유니클로 72개 매장 확장으로 본 대만 패션 시장 변화입니다. 마르디 메크르디와 무신사의 대만 진입 순서를 정리하고, 한국 중소 브랜드가 매장보다 먼저 확인할 것을 담았습니다."
 date: "2026-12-11"
+time: "05:11"
 category: "대만 마케팅 소식"
 image: "/columns/taiwan-fast-fashion-og.jpg"
 thumb: "/columns/taiwan-fast-fashion-thumb-square.jpg"
