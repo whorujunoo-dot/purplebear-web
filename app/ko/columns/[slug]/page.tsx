@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/Section";
-import { getAllColumns, getColumn } from "@/lib/columns";
+import { getAllColumns, getColumn, getRelatedColumns } from "@/lib/columns";
 import { SITE_URL, site } from "@/lib/site";
 import { ogFor } from "@/lib/meta";
 import { columnAuthor, columnAuthorUrl, columnAuthorImageUrl } from "@/lib/author";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedColumns from "@/components/RelatedColumns";
 import ReadingProgress from "@/components/ReadingProgress";
 import { faqJsonLd } from "@/components/FaqList";
 
@@ -91,6 +92,7 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
             상담 신청하기 →
           </Link>
         </div>
+        <RelatedColumns items={getRelatedColumns(c.slug)} />
       </Container>
     </article>
   );
