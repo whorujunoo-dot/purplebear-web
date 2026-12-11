@@ -29,6 +29,11 @@ export type Column = {
    * 없으면 목록에서 image 를 가로형으로 씁니다. 공유 미리보기에는 쓰지 않습니다(그건 image).
    */
   thumb?: string;
+  /**
+   * 머리말 related: ["다른-글-주소", ...] (선택). "함께 읽으면 좋은 글"에 먼저 보여 줄 글.
+   * 비우면 같은 분류·겹치는 검색어·최신 순으로 자동으로 고릅니다.
+   */
+  related: string[];
   /** 본문의 "## 자주 묻는 질문" 부분. 없으면 빈 배열. FAQPage 구조화 데이터에 씁니다. */
   faqs: ColumnFaq[];
 };
@@ -69,6 +74,7 @@ export function getAllColumns(): Column[] {
         html: marked.parse(content, { async: false }) as string,
         image: columnImage(data.image, f),
         thumb: columnImage(data.thumb, f),
+        related: Array.isArray(data.related) ? data.related.map(String) : [],
         faqs: extractFaqs(content),
       };
     })
@@ -78,4 +84,28 @@ export function getAllColumns(): Column[] {
 
 export function getColumn(slug: string) {
   return getAllColumns().find((c) => c.slug === slug);
+}
+
+/**
+ * 칼럼 글 끝 "함께 읽으면 좋은 글". 사이트 안에 더 머물게 하려고 다른 칼럼을 이어 줍니다.
+ * 순서: 머리말 related 에 적은 글 → 같은 분류 + 겹치는 검색어가 많은 글 → 최신 글.
+ * 새 글이 올라오면 원고를 고치지 않아도 자동으로 반영됩니다.
+ */
+export function getRelatedColumns(slug: string, limit = 3): Column[] {
+  const all = getAllColumns();
+  const me = all.find((c) => c.slug === slug);
+  if (!me) return [];
+  const others = all.filter((c) => c.slug !== slug);
+  const picked = me.related
+    .map((s) => others.find((c) => c.slug === s))
+    .filter((c): c is Column => Boolean(c));
+  const kw = new Set(me.keywords);
+  const score = (c: Column) =>
+    (c.category === me.category ? 1 : 0) + c.keywords.filter((k) => kw.has(k)).length * 2;
+  const rest = others
+    .filter((c) => !picked.includes(c))
+    .map((c, i) => ({ c, s: score(c), i })) // i: 최신 순서(getAllColumns 가 최신 먼저)
+    .sort((a, b) => b.s - a.s || a.i - b.i)
+    .map((x) => x.c);
+  return [...picked, ...rest].slice(0, limit);
 }
