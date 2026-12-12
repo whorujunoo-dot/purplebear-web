@@ -169,7 +169,7 @@ export default function KoHome() {
       )}
 
       {/* 업종별 보고서 받기 */}
-      <section className="pb-20 md:pb-28">
+      <section id="report" className="scroll-mt-24 pb-20 md:pb-28">
         <Container>
           <Reveal>
             <ReportCTA place="home" />
