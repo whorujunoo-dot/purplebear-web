@@ -1,4 +1,4 @@
-import ReportCTA from "@/components/ReportCTA";
+import { KakaoReportLink, ContactLink } from "@/components/KakaoReportLink";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -87,12 +87,17 @@ export default async function ColumnPage({ params }: { params: Promise<{ slug: s
         </p>
         <div id="column-body" className="prose-pb mt-10" dangerouslySetInnerHTML={{ __html: c.html }} />
         <AuthorBox />
-        <ReportCTA place="column" className="mt-8" />
         <div className="mt-8 rounded-3xl border-2 border-ink bg-sun p-8 md:p-10">
-          <p className="text-xl font-black tracking-[-0.03em] md:text-2xl">대만 인플루언서 체험, 지금 상담해 보세요.</p>
-          <Link href="/ko/contact/" className="mt-5 inline-flex rounded-full border-2 border-ink bg-plum px-6 py-3 font-bold text-white hover:bg-plum-dark">
-            상담 신청하기 →
-          </Link>
+          <p className="text-xl font-black tracking-[-0.03em] md:text-2xl">대만 현지 반응부터 보고, 필요하면 상담하세요.</p>
+          <p className="mt-3 leading-[1.8] text-ink-2">카카오톡 채널을 추가하시면 업종별 대만 현지 반응 보고서를 무료로 받아 보실 수 있습니다.</p>
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row">
+            <KakaoReportLink place="column" className="inline-flex items-center justify-center rounded-full border-2 border-ink bg-[#FEE500] px-6 py-3 font-bold text-ink hover:-translate-y-0.5 transition-transform">
+              카카오톡으로 무료 보고서 받기
+            </KakaoReportLink>
+            <ContactLink place="column" className="inline-flex items-center justify-center rounded-full border-2 border-ink bg-plum px-6 py-3 font-bold text-white hover:bg-plum-dark">
+              상담 신청하기 →
+            </ContactLink>
+          </div>
         </div>
         <RelatedColumns items={getRelatedColumns(c.slug)} />
       </Container>

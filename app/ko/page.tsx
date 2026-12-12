@@ -6,6 +6,7 @@ import HeroVisual from "@/components/HeroVisual";
 import ProcessSteps from "@/components/ProcessSteps";
 import FaqList from "@/components/FaqList";
 import ReportCTA from "@/components/ReportCTA";
+import { KakaoReportLink, ContactLink } from "@/components/KakaoReportLink";
 import { Container, Eyebrow, H2 } from "@/components/Section";
 import { painPoints, services, steps, faqs, marqueeWords } from "@/lib/content";
 import { getAllColumns } from "@/lib/columns";
@@ -198,9 +199,14 @@ export default function KoHome() {
               <H2 className="max-w-3xl">대만 소비자의 첫 반응,<br />먼저 확인해 보세요.</H2>
               <p className="mt-5 max-w-md text-[17px] leading-[1.75] text-white/80">양식 작성은 1분이면 끝납니다. 확인 후 남겨 주신 연락처로 연락드립니다.</p>
             </div>
-            <Link href="/ko/contact/" className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border-2 border-ink bg-sun px-8 py-4 text-[17px] font-bold text-ink transition-transform hover:-translate-y-0.5 md:self-auto">
-              상담 신청하기 <span aria-hidden>→</span>
-            </Link>
+            <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
+              <KakaoReportLink place="home_bottom" className="inline-flex items-center justify-center rounded-full border-2 border-ink bg-[#FEE500] px-7 py-4 text-[17px] font-bold text-ink transition-transform hover:-translate-y-0.5">
+                카카오톡으로 무료 보고서 받기
+              </KakaoReportLink>
+              <ContactLink place="home_bottom" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink bg-sun px-7 py-4 text-[17px] font-bold text-ink transition-transform hover:-translate-y-0.5">
+                상담 신청하기 <span aria-hidden>→</span>
+              </ContactLink>
+            </div>
           </Reveal>
         </Container>
       </section>
