@@ -2,7 +2,7 @@
 title: "대만 외식 시장 양극화, 한국 외식 브랜드는 어느 가격대로 들어가야 할까"
 description: "대만 외식 그룹 왕품과 상빈은 11월 매출 신기록을 냈지만 대만 일반 식당 매출은 줄었습니다. 1만 원대 식당이 밀리는 대만 외식 시장 양극화와, 대만에 들어온 한국 외식 브랜드가 자리 잡은 방식을 정리했습니다."
 date: "2026-12-12"
-time: "12:08"
+time: "12:09"
 category: "대만 마케팅 소식"
 image: "/columns/tw-dining-og.jpg"
 thumb: "/columns/tw-dining-thumb-square.jpg"
