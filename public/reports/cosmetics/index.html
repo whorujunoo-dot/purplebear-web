@@ -82,9 +82,24 @@ ol.check b{display:block;margin-bottom:4px}
 .src li{margin-bottom:6px}
 footer{background:var(--plum);color:#d9cbe5;padding:26px 20px;font-size:13.5px}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+.sitebar{background:#2B2622}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px}
+.sitebar a{color:#F4EFE6;text-decoration:none;font-weight:700;font-size:14px}
+.sitebar .home{display:flex;align-items:center;gap:8px;font-size:15px}
+.sitebar .home svg{width:24px;height:24px}
+.sitebar nav{display:flex;gap:14px;position:static;background:none;border:0;padding:0;margin:0;overflow:visible}
+.sitebar nav a{background:none;border:0;padding:0;margin:0;color:#F4EFE6;white-space:nowrap}
+.btn2{display:inline-block;margin-top:10px;margin-left:6px;padding:13px 22px;border-radius:999px;border:2px solid #2B2622;background:#fff;color:#2B2622;font-weight:800;text-decoration:none}
+.related{margin-top:50px}
+.related .grid{display:grid;gap:12px}
+.related .grid a{display:flex;gap:14px;align-items:center;padding:12px;border:2px solid #2B2622;border-radius:18px;background:#fff;color:#2B2622;text-decoration:none;font-weight:700;line-height:1.5}
+.related .grid img{width:72px;height:72px;border-radius:12px;flex:none;object-fit:cover}
+.related .more{display:inline-block;margin-top:14px;font-weight:800;color:#5E2A6E}
 </style>
 </head>
 <body>
+<div class="sitebar"><div class="wrap"><a class="home" href="/ko/?utm_source=report&amp;utm_medium=report_cosmetics&amp;utm_campaign=industry_report"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="54" cy="46" r="27" fill="#F4EFE6"/><circle cx="146" cy="46" r="27" fill="#F4EFE6"/><rect x="12" y="40" width="176" height="118" rx="48" fill="#F4EFE6"/><path d="M48 146 Q46 176 30 194 Q76 188 104 154 Z" fill="#F4EFE6"/><circle cx="64" cy="100" r="13" fill="#B99AD6"/><circle cx="100" cy="100" r="13" fill="#B99AD6"/><circle cx="136" cy="100" r="13" fill="#B99AD6"/></svg>퍼플베어 코퍼레이션</a><nav><a href="/ko/columns/">칼럼</a><a href="/ko/contact/">상담 신청</a></nav></div></div>
 <header><div class="wrap">
   <div class="brand"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="54" cy="46" r="27" fill="#F4EFE6"/><circle cx="146" cy="46" r="27" fill="#F4EFE6"/><rect x="12" y="40" width="176" height="118" rx="48" fill="#F4EFE6"/><path d="M48 146 Q46 176 30 194 Q76 188 104 154 Z" fill="#F4EFE6"/><circle cx="64" cy="100" r="13" fill="#B99AD6"/><circle cx="100" cy="100" r="13" fill="#B99AD6"/><circle cx="136" cy="100" r="13" fill="#B99AD6"/></svg>Purple Bear Corporation</div>
   <div class="kicker">업종별 대만 현지 반응 보고서 · 화장품</div>
@@ -231,7 +246,8 @@ footer{background:var(--plum);color:#d9cbe5;padding:26px 20px;font-size:13.5px}
   <div class="cta">
     <h2>우리 브랜드 이름으로 대만 반응을 따로 찾아 드립니다</h2>
     <p>이 보고서는 업종 전체의 흐름입니다. 브랜드 이름을 남겨 주시면 디카드, 스레드, 대만 쇼핑몰에서 우리 제품과 비슷한 제품이 어떤 반응을 얻는지 따로 찾아 정리해 드립니다. 진단 범위와 조건은 상담에서 안내합니다.</p>
-    <a class="btn" href="http://pf.kakao.com/_PykxmX/chat" onclick="window.gtag&&gtag('event','kakao_chat_click',{report:'cosmetics'})">카카오톡으로 진단 문의하기</a>
+    <a class="btn" href="https://pf.kakao.com/_PykxmX/chat" onclick="window.gtag&&gtag('event','kakao_chat_click',{report:'cosmetics'})">카카오톡으로 진단 문의하기</a>
+    <a class="btn2" href="/ko/contact/" onclick="window.gtag&&gtag('event','report_contact_click',{report:'cosmetics'})">사이트에서 상담 신청하기</a>
   </div>
 </section>
 
@@ -254,6 +270,8 @@ footer{background:var(--plum);color:#d9cbe5;padding:26px 20px;font-size:13.5px}
     <li>디카드 규모: 2024년 10월 대만 언론에 나온 회사 발표. 매장 수: 코스메드 벨라 2026년 9월, 왓슨스 공상시보 2026년 5월</li>
   </ul>
 </section>
+
+<section class="related"><h2>함께 읽으면 좋은 칼럼</h2><div class="grid"><a href="/ko/columns/taiwan-korean-cosmetics-repurchase/"><img src="/columns/tw-kbeauty-repurchase-thumb-square.jpg" alt="" loading="lazy">대만에서도 파는 한국 화장품, 대만 소비자는 왜 굳이 한국 갈 때 쟁여 올까</a><a href="/ko/columns/coupang-taiwan-korean-beauty/"><img src="/columns/coupang-tw-kbeauty-thumb-square.jpg" alt="" loading="lazy">대만 쿠팡 한국 화장품 100곳 돌파, 이제 입점만으로 팔릴까</a><a href="/ko/columns/taiwan-influencer-marketing-basics/"><img src="/columns/taiwan-influencer-basics-thumb-square-v2.jpg" alt="" loading="lazy">대만 인플루언서 마케팅, 한국에서 하던 대로 하면 막히는 5가지</a></div><a class="more" href="/ko/columns/">칼럼 전체 보기 →</a></section>
 
 </div></main>
 <footer><div class="wrap"><a href="/ko/" style="color:#fff;font-weight:700">purplebearcorp.com</a> · Purple Bear Corporation · 대만 현지 반응 보고서는 공개된 자료와 현지 게시물을 바탕으로 정리했으며, 개별 게시물은 한 사람의 경험입니다.</div></footer>
