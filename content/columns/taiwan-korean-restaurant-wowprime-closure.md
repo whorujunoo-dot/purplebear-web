@@ -2,7 +2,7 @@
 title: "대만 외식 대기업이 연 한국식 식당 2곳, 왜 둘 다 3년을 못 넘겼을까"
 description: "대만 외식 대기업 왕품이 연 한국식 바비큐 진구친구가 2026년 12월 9일 문을 닫았습니다. 2025년 3월 닫은 한식 브랜드 추와에 이어 두 번째입니다. 대만 기사와 스레드·디카드 반응으로 대만 한식당이 짧게 끝나는 이유와 한국 외식 브랜드가 볼 점을 정리했습니다."
 date: "2026-12-12"
-time: "00:00"
+time: "11:35"
 category: "대만 마케팅 소식"
 image: "/columns/wowprime-kbbq-og.jpg"
 thumb: "/columns/wowprime-kbbq-thumb-square.jpg"
