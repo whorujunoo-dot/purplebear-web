@@ -5,6 +5,7 @@ import Marquee from "@/components/Marquee";
 import HeroVisual from "@/components/HeroVisual";
 import ProcessSteps from "@/components/ProcessSteps";
 import FaqList from "@/components/FaqList";
+import ReportCTA from "@/components/ReportCTA";
 import { Container, Eyebrow, H2 } from "@/components/Section";
 import { painPoints, services, steps, faqs, marqueeWords } from "@/lib/content";
 import { getAllColumns } from "@/lib/columns";
@@ -165,6 +166,15 @@ export default function KoHome() {
           </Container>
         </section>
       )}
+
+      {/* 업종별 보고서 받기 */}
+      <section className="pb-20 md:pb-28">
+        <Container>
+          <Reveal>
+            <ReportCTA place="home" />
+          </Reveal>
+        </Container>
+      </section>
 
       {/* 자주 묻는 질문 */}
       <section className="pb-20 md:pb-28">
