@@ -63,7 +63,7 @@ keywords: ["대만 진출", "대만 패션 시장", "무신사 스탠다드", "�
 
 <p style="font-size:0.8125rem;color:#8a8079;margin-top:-0.5rem">출처: 공상시보(사진 제공: H&amp;M)</p>
 
-같은 기사에는 다른 흐름도 나옵니다. 2023년 타이베이 12개 구에서 임대료가 가장 비싼 점포 12곳 가운데 8곳이 25평 이하였습니다. 인력난과 온라인 판매 병행 때문에 **작은 매장**을 찾는 업체가 늘었다는 설명입니다.
+같은 기사에 따르면 2023년 타이베이 12개 구에서 임대료가 가장 비싼 점포 12곳 가운데 8곳이 25평 이하였습니다. 인력난과 온라인 판매 병행 때문에 **작은 매장**을 찾는 업체가 늘었다는 설명입니다.
 
 건물 매각 소식은 대만 방송도 다뤘습니다. 무신사 입점 소문이 돌던 자리가 결국 매물로 나왔다는 내용입니다.
 
@@ -97,7 +97,7 @@ keywords: ["대만 진출", "대만 패션 시장", "무신사 스탠다드", "�
 
 <p style="font-size:0.8125rem;color:#8a8079;margin-top:-0.5rem">출처: 대만 구글 검색 화면(2026년 12월 10일)</p>
 
-이 소문에서 눈여겨볼 점은 매장 위치보다 **무신사가 매장을 열기 전에 이미 가지고 있던 숫자**입니다.
+무신사는 **매장을 열기 전에 이미 대만 수요를 숫자로 확인했습니다.**
 
 - 무신사 글로벌 스토어의 대만 매출은 2023년부터 2025년까지 해마다 두 배 넘게 늘었습니다([SBS Biz, 2026년 7월 8일](https://biz.sbs.co.kr/amp/article/20000321341)).
 - 2026년 1월부터 9월 중순까지 대만 거래액은 1년 전 같은 기간보다 약 340% 늘었습니다. 여성 패션이 거래액의 41%였습니다([머니투데이방송, 2026년 9월 21일](https://news.mtn.co.kr/news-detail/2026092109220473979)).
@@ -109,7 +109,7 @@ keywords: ["대만 진출", "대만 패션 시장", "무신사 스탠다드", "�
 
 ## 4. 한국 브랜드는 어떻게 대만 매장을 늘릴 수 있었나
 
-무신사만의 이야기는 아닙니다. 대만에서 단독 매장을 연 한국 디자이너 브랜드 마르디 메크르디의 경우를 날짜순으로 보면 순서가 더 분명합니다.
+대만에서 단독 매장을 연 한국 디자이너 브랜드 마르디 메크르디의 경우를 날짜순으로 보면 순서가 더 분명합니다.
 
 <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:0.95rem;margin:0 0 1.25rem"><thead><tr><th style="text-align:left;padding:8px 10px;border-bottom:2px solid #2B2622;font-weight:800;white-space:nowrap">시기</th><th style="text-align:left;padding:8px 10px;border-bottom:2px solid #2B2622;font-weight:800;white-space:nowrap">무슨 일이 있었나</th></tr></thead><tbody><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">2024년 이전</td><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">대만 소비자가 한국 여행이나 대행 구매로 사던 브랜드</td></tr><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">2024년 3월</td><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">타이베이 편집숍 '프루이션'에서 대만 한정 색상 상품 판매</td></tr><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">2024년 6월 28일</td><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">프루이션이 대만 총대리를 맡고 대만 공식 온라인몰 개설</td></tr><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">2024년 9월</td><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">타이중·타이베이 백화점에 첫 단독 매장 2곳</td></tr><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">2026년 11월</td><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">대만 매장 5곳(타이베이·신주·타이중)</td></tr></tbody></table></div>
 

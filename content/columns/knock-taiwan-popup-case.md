@@ -9,7 +9,7 @@ thumb: "/columns/knock-taiwan-thumb-square.jpg"
 keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디토너", "대만 진출", "대만 화장품 시장", "대만 화장품 수출", "해외 팝업스토어", "대만 팝업스토어", "신광 미츠코시"]
 ---
 
-대만 진출을 고민하는 한국 브랜드라면 팝업스토어보다 먼저 준비할 것이 있습니다. 노크 바디토너의 대만 진출 5개월을 따라가 보니, 답은 <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">다시 살 수 있는 판매처</strong>와 <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">현지 사람이 직접 쓴 후기</strong>였습니다.
+대만 진출을 고민하는 한국 브랜드라면 팝업스토어보다 먼저 준비할 것이 있습니다. 노크 바디토너의 대만 진출 5개월을 따라가 보니, 노크는 팝업보다 <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">다시 살 수 있는 판매처</strong>와 <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">현지 사람이 직접 쓴 후기</strong>를 먼저 갖췄습니다.
 
 <div style="background:#fbf8f2;border:2px solid #2b2622;border-radius:14px;padding:18px 20px;margin:1.75rem 0">
 <div style="font-weight:900;color:#2b2622;font-size:1.05rem;margin-bottom:10px">3줄 요약</div>
@@ -36,7 +36,7 @@ keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디�
 
 <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:0.95rem;margin:0 0 1.25rem"><thead><tr><th style="text-align:left;padding:8px 10px;border-bottom:2px solid #2B2622;font-weight:800;white-space:nowrap">검색어</th><th style="text-align:right;padding:8px 10px;border-bottom:2px solid #2B2622;font-weight:800;white-space:nowrap">PC</th><th style="text-align:right;padding:8px 10px;border-bottom:2px solid #2B2622;font-weight:800;white-space:nowrap">모바일</th><th style="text-align:right;padding:8px 10px;border-bottom:2px solid #2B2622;font-weight:800;white-space:nowrap">합계</th></tr></thead><tbody><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">노크 바디토너</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">840</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">5,700</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">6,540</td></tr><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">노크 서울바닐라</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">160</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">1,240</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">1,400</td></tr><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">노크 바디버터</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">130</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">850</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">980</td></tr><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">노크 매장</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">70</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">500</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">570</td></tr><tr><td style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">노크 아카이브</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">20</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">60</td><td style="text-align:right;padding:8px 10px;border-bottom:1px solid #ddd3c4;vertical-align:top">80</td></tr></tbody></table></div>
 
-- **제품 이름 검색이 압도적으로 많습니다.** 상위 검색어가 모두 '바디토너', '서울바닐라', '바디버터' 같은 제품 이름입니다. 소비자는 '노크'라는 브랜드보다 '바디 토너'라는 제품을 먼저 기억하는 셈입니다(해석). <span style="color:#8b8178;font-size:0.9375rem">'노크' 한 단어 검색은 일반 단어와 섞여 있어 브랜드 검색량과 직접 비교하지는 않았습니다.</span>
+- **제품 이름 검색이 압도적으로 많습니다.** 상위 검색어가 모두 '바디토너', '서울바닐라', '바디버터' 같은 제품 이름입니다. 소비자는 '노크'라는 브랜드보다 '바디 토너'라는 제품을 먼저 기억합니다(해석). <span style="color:#8b8178;font-size:0.9375rem">'노크' 한 단어 검색은 일반 단어와 섞여 있어 브랜드 검색량과 직접 비교하지는 않았습니다.</span>
 - **검색자는 <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">여성 76.7%, 20대 45%, 30대 25%</strong>** 입니다. 20~30대 여성이 전체의 중심입니다.
 - **모바일 비중이 75% 이상**입니다.
 - 연관 검색어 대부분이 전월보다 10~45% 줄었습니다. 한국에서는 검색 관심이 정점을 지났을 수 있습니다(추정).
@@ -82,7 +82,7 @@ keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디�
 
 <figure style="margin:2.5rem 0 2.75rem"><img src="/columns/knock-taiwan-official-event-post.jpg" alt="노크 대만 공식 인스타그램의 팝업 행사 안내 게시물 화면. 좋아요 45개, 게시일 12월 2일" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid #e2d9c9;max-width:380px;margin:0 auto;display:block"><div style="background:#fbf8f2;border:1px solid #e2d9c9;border-left:4px solid #5e2a6e;border-radius:10px;padding:14px 16px;margin:0.75rem 0 0;font-size:0.975rem;line-height:1.75;color:#2b2622"><div style="font-size:0.75rem;font-weight:800;color:#5e2a6e;letter-spacing:0.02em;margin-bottom:6px">한국어 번역</div>크리스마스 스페셜이 왔어요!<br>개장 선물부터 크리스마스 꾸미기, 방문 인증 선물까지 12월 한정 선물을 준비했어요.<br>12월 한정 행사 한눈에 보기: 개장 첫 주 한정 선물 · 크리스마스 꾸미기 체험 · 방문 인증 선물<br>이번 겨울, 노크에서 나만의 크리스마스 선물을 찾아보세요!<br><strong style="color:#c2412d">게시물 아래: 좋아요 45개 · 12월 2일</strong></div><figcaption style="font-size:0.8125rem;color:#8a8079;margin:0.5rem 0 0">출처: 노크 대만 공식 인스타그램(2026년 12월 2일 게시, 12월 10일 화면)</figcaption></figure>
 
-같은 시기 소비자 한 명이 올린 후기는 전혀 다른 숫자를 만들었습니다.
+같은 시기 소비자 한 명이 올린 후기는 조회 11만 회, 좋아요 2,200개였습니다.
 
 <figure style="margin:2.5rem 0 2.75rem"><img src="/columns/knock-taiwan-likes-compare.gif" alt="두 게시물의 좋아요 비교. 노크 대만 공식 인스타그램 행사 안내 게시물 좋아요 45개, 대만 소비자의 스레드 구매 후기 좋아요 2,200개, 약 50배 차이" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid #e2d9c9"></figure>
 
@@ -93,11 +93,11 @@ keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디�
 <figure style="margin:2.5rem 0 2.75rem"><img src="/columns/knock-taiwan-threads-review-full.jpg" alt="개장 당일 대만 소비자가 스레드에 올린 노크 팝업 구매 후기와 댓글. 조회 11만 회, 좋아요 2,200개, 공유 1,600회" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid #e2d9c9"><div style="background:#fbf8f2;border:1px solid #e2d9c9;border-left:4px solid #5e2a6e;border-radius:10px;padding:14px 16px;margin:0.75rem 0 0;font-size:0.975rem;line-height:1.75;color:#2b2622"><div style="font-size:0.75rem;font-weight:800;color:#5e2a6e;letter-spacing:0.02em;margin-bottom:6px">한국어 번역</div>노크가 신이 A11에 팝업으로 왔어요<br><strong>크리스마스 교환 선물로 사기 딱 좋아요!</strong><br>저는 세럼 미스트랑 바다 소금 오일을 샀어요~<br>(향이 다 마음에 들고, 포장도 너무 귀여워요)<br>신이 A11 1층<br><br><strong>댓글</strong> 가격대가 궁금해요<br><strong>작성자 답글</strong> 495대만달러부터~ 전부 1,000대만달러 이하예요!<br><span style="color:#8b8178;font-size:0.9375rem">화면 위 "조회 11만회", 게시물 아래 좋아요 2.2천 · 댓글 12 · 다시 올리기 68 · 공유 1.6천</span></div><figcaption style="font-size:0.8125rem;color:#8a8079;margin:0.5rem 0 0">출처: 스레드, 대만 소비자 게시물(2026년 12월 1일)</figcaption></figure>
 
 - **공식 계정에서 반응이 가장 큰 게시물은 경품 이벤트였습니다.** 댓글 561개는 참여 조건에 댓글이 들어간 결과로 보이며(추정), 팝업 자체에 대한 관심과는 구분해서 봐야 합니다.
-- **영상 플랫폼은 비어 있습니다.** 유튜브와 틱톡에서는 팝업 관련 영상을 찾지 못했습니다. 향과 사용감을 보여 주는 제품인데 영상 후기가 없다는 점은 <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">앞으로 채울 수 있는 빈자리</strong>입니다.
+- **영상 플랫폼은 비어 있습니다.** 유튜브와 틱톡에서는 팝업 관련 영상을 찾지 못했습니다. 향과 사용감을 보여 주는 제품인데 <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">영상 후기는 아직 하나도 없습니다</strong>.
 
 <span style="color:#8b8178;font-size:0.9375rem">팝업 기간은 2027년 1월 3일까지이므로, 지금 숫자로 성패를 판단하기는 이릅니다.</span>
 
-<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>공식 계정 좋아요 45개와 소비자 후기 좋아요 2,200개의 차이를 저는 <strong>"누가 말하느냐"의 차이</strong>로 봅니다. 같은 제품이라도 브랜드가 말하면 광고로, 대만 소비자가 "교환 선물로 딱 좋다"고 말하면 추천으로 읽힙니다.</p><p>대만에 처음 들어가는 브랜드라면 공식 계정 팔로워를 키우는 데 힘을 먼저 쏟기보다, <strong>현지 사람의 첫 후기를 먼저 만드는 편이 빠르다</strong>고 판단하는 이유입니다.</p></div>
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>공식 계정 좋아요 45개와 소비자 후기 좋아요 2,200개의 차이를 저는 <strong>"누가 말하느냐"의 차이</strong>로 봅니다. 같은 제품이라도 브랜드가 말하면 광고로, 대만 소비자가 "교환 선물로 딱 좋다"고 말하면 추천으로 읽힙니다.</p><p>대만에 처음 들어가는 브랜드라면 공식 계정 팔로워를 키우기 전에 <strong>현지 사람의 첫 후기부터 만드시길 권합니다</strong>.</p></div>
 
 팝업 행사는 아래 세 가지입니다(노크 대만 공식 인스타그램, 2026년 12월 2일, [CTWANT](https://www.ctwant.com/article/509691/)). 대표 제품인 바디 토너 300ml는 950대만달러입니다.
 
@@ -122,7 +122,7 @@ keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디�
 
 <figure style="margin:2.5rem 0 2.75rem"><img src="/columns/knock-taiwan-entry-timeline.gif" alt="노크 대만 진출 순서. 7월 1일 LINE 선물하기 입점, 11월 12일 LINE 공식 계정 개설, 11월 13일 경품 이벤트, 11월 27일 쇼피 공식몰 개점, 12월 1일 백화점 팝업 개장" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid #e2d9c9"></figure>
 
-날짜 순서로 보면 팝업이 앞선 판매처와 어떻게 이어지는지 보입니다.
+노크가 팝업을 마지막에 연 배경은 세 가지로 볼 수 있습니다.
 
 **첫째, 향은 화면으로 전달되지 않습니다.** 노크의 주력 상품은 향(피스타치오, 바닐라, 바다 소금 등)으로 고르는 바디 제품이라, 직접 맡아 보고 사는 경우가 많습니다. 실제로 대만 후기들도 사용감보다 향 이야기를 먼저 합니다.
 
@@ -161,12 +161,12 @@ keywords: ["대만 마케팅", "대만 마케팅 성공사례", "노크 바디�
 
 <div style="background:#5e2a6e;color:#fff;border-radius:14px;padding:20px 22px;margin:1.5rem 0 1.75rem;line-height:1.75">
 <div style="font-weight:900;font-size:1.1rem;margin-bottom:8px">한 줄로 줄이면</div>
-<div style="font-size:1.05rem">팝업은 첫걸음이 아니라 마지막 단계였고, 가장 멀리 간 것은 <span style="color:#f7d44c;font-weight:800">공식 계정이 아니라 소비자 후기</span>였습니다.</div>
+<div style="font-size:1.05rem">노크는 팝업을 마지막 단계에 열었고, 가장 멀리 퍼진 글은 <span style="color:#f7d44c;font-weight:800">소비자 후기 한 건</span>이었습니다.</div>
 </div>
 
 - <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">판매처를 먼저 열고, 체험 공간은 나중에.</strong> 체험한 사람이 다시 살 곳이 없으면 팝업 효과는 행사 기간에서 끝납니다.
 - <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">공식 계정보다 개인 후기가 멀리 갑니다.</strong> 팔로워 2,792명의 공식 계정 게시물보다 개인 후기 한 건이 조회 11만 회를 만들었습니다. 대만 진출 초기에는 공식 계정을 키우는 것보다 현지 사람이 자기 말로 쓴 후기를 늘리는 쪽이 빠를 수 있습니다. 대만 인플루언서와 일할 때 확인할 점은 [대만 인플루언서 마케팅, 시작 전에 알아둘 5가지](/ko/columns/taiwan-influencer-marketing-basics/)에 정리했습니다.
-- <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">영상 후기는 아직 비어 있는 자리입니다.</strong> 향과 사용감을 보여 주는 품목이라면, 현지 창작자의 짧은 영상으로 먼저 알리는 것도 방법입니다.
+- <strong style="color:#5e2a6e;background:#f1e9f8;padding:1px 4px;border-radius:4px">영상 후기는 아직 없습니다.</strong> 향과 사용감을 보여 주는 품목이라면, 현지 창작자의 짧은 영상으로 먼저 알리는 것도 방법입니다.
 
 퍼플베어는 대만 현지 인플루언서와 함께 한국 브랜드의 제품 체험과 후기를 만드는 일을 합니다. 팝업 전후로 현지 반응을 쌓고 싶거나, 우리 브랜드의 대만 진입 순서를 함께 점검하고 싶다면 아래에서 문의해 주세요.
 

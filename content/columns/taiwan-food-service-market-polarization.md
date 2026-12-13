@@ -10,11 +10,11 @@ related: ["taiwan-korean-restaurant-wowprime-closure", "mucent-taiwan-three-stor
 keywords: ["대만 외식 시장", "대만 프랜차이즈", "대만 진출", "외식 프랜차이즈 해외진출", "대만 한식당", "대만 카페", "컴포즈커피 대만", "대만 뷔페"]
 ---
 
-대만 외식 시장이 둘로 갈라지고 있습니다. 1인 **약 8만 원짜리 뷔페는 예약이 매진**되는데, 한 끼 **약 8천에서 1만 6천 원 사이 식당은 설 자리를 잃고** 있습니다. 대만에 외식 브랜드를 내려는 한국 기업이라면 "얼마짜리 가게로 들어갈 것인가"를 먼저 정해야 하는 이유입니다.
+대만 외식 시장이 둘로 갈라지고 있습니다. 1인 **약 8만 원짜리 뷔페는 예약이 매진**되는데, 한 끼 **약 8천에서 1만 6천 원 사이 식당은 설 자리를 잃고** 있습니다. 대만에 외식 브랜드를 내려는 한국 기업이라면 "얼마짜리 가게로 들어갈 것인가"를 먼저 정해야 합니다.
 
 **3줄 요약**
 
-1. 대만 외식 대기업 왕품과 상빈은 2026년 11월 매출이 같은 달 기준 역대 최고였습니다. 같은 기간 대만 일반 식당 매출은 오히려 줄었습니다.
+1. 대만 외식 대기업 왕품과 상빈은 2026년 11월 매출이 같은 달 기준 역대 최고였습니다. 같은 기간 대만 일반 식당 매출은 줄었습니다.
 2. 대만 현지 전문가는 한 끼 200에서 400대만달러(약 8천에서 1만 6천 원) 식당이 사라지고 있다고 봅니다. 손님은 아주 싸고 빠른 곳, 아니면 돈을 쓸 이유가 분명한 곳으로 갈립니다.
 3. 2026년 대만에서 화제가 된 한국 외식 브랜드도 이 두 끝에 서 있었습니다. 편의점 커피 가격의 컴포즈커피, 예약이 먼저 차는 서울 성수동 토스트 가게 스탠다드브레드입니다.
 
@@ -36,21 +36,21 @@ keywords: ["대만 외식 시장", "대만 프랜차이즈", "대만 진출", "�
 
 <p style="font-size:0.8125rem;color:#8a8079;margin-top:-0.5rem">출처: 대만 경제일보(2026년 12월 9일). 증가율은 전년 같은 달·같은 기간 대비. 원화는 2026년 12월 12일 와이즈 기준 환율 1대만달러 40.14원으로 환산</p>
 
-상빈의 가격표를 보면 어디서 돈이 늘었는지 보입니다. 대만 디지털 매체 수웨이스다이에 따르면 상빈의 중간 가격 뷔페는 1인 약 700에서 1,000대만달러(약 2만 8천에서 4만 원)이고, 고급 뷔페는 1,500대만달러(약 6만 원)를 넘습니다. 가장 비싼 곳은 4,000대만달러(약 16만 원)에 가깝습니다. 이 고급 뷔페 4개 브랜드가 2025년에 44억 대만달러(약 1,770억 원)를 넘게 벌어, 그룹 매출의 3분의 1 이상을 차지했습니다.
+대만 디지털 매체 수웨이스다이에 따르면 상빈의 중간 가격 뷔페는 1인 약 700에서 1,000대만달러(약 2만 8천에서 4만 원)이고, 고급 뷔페는 1,500대만달러(약 6만 원)를 넘습니다. 가장 비싼 곳은 4,000대만달러(약 16만 원)에 가깝습니다. 이 고급 뷔페 4개 브랜드가 2025년에 44억 대만달러(약 1,770억 원)를 넘게 벌어, 그룹 매출의 3분의 1 이상을 차지했습니다.
 
 <p style="font-size:0.8125rem;color:#8a8079;margin-top:-0.5rem">출처: 대만 수웨이스다이(2026년 12월 9일)</p>
 
 ## 2. 그런데 대만 식당 전체 매출은 왜 줄었나
 
-같은 시기 대만 정부 통계는 다른 그림을 보여 줍니다. 대만 경제부가 2026년 11월 24일 발표한 10월 외식업 매출은 901억 대만달러(약 3조 6천억 원)로 1년 전보다 0.7% 늘었습니다. 겉으로는 10월 기준 최고치입니다.
+대만 경제부가 2026년 11월 24일 발표한 10월 외식업 매출은 901억 대만달러(약 3조 6천억 원)로 1년 전보다 0.7% 늘었습니다. 겉으로는 10월 기준 최고치입니다.
 
-그러나 그중 일반 식당 매출은 **0.7% 줄었습니다.** 같은 기간 대만 외식 물가가 3.01% 올랐으니, 물가를 빼면 손님이 실제로 쓴 양은 줄어든 셈입니다. 대만 경제부는 물가 상승률이 여섯 달 연속 2%를 넘어 소비 일부를 누르고 있다고 설명했습니다. 11월 외식업 매출 전망도 1년 전보다 1% 감소에서 2.1% 증가 사이로 낮게 잡았습니다.
+그러나 그중 일반 식당 매출은 **0.7% 줄었습니다.** 같은 기간 대만 외식 물가가 3.01% 올랐으니, 물가를 빼면 손님이 실제로 쓴 양은 줄었습니다. 대만 경제부는 물가 상승률이 여섯 달 연속 2%를 넘어 소비 일부를 누르고 있다고 설명했습니다. 11월 외식업 매출 전망도 1년 전보다 1% 감소에서 2.1% 증가 사이로 낮게 잡았습니다.
 
 <p style="font-size:0.8125rem;color:#8a8079;margin-top:-0.5rem">출처: 대만 중앙통신사(2026년 11월 24일), 대만 연합보(2026년 11월 25일)</p>
 
 정리하면 **시장 전체는 제자리인데 큰 회사 두 곳은 크게 늘었습니다.** 누군가의 몫이 그만큼 줄었다는 뜻입니다.
 
-<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>저는 이 두 숫자를 같이 놓고 봐야 한다고 생각합니다. 대만 외식 시장은 커지는 시장이라기보다 <strong>손님이 옮겨 가는 시장</strong>입니다. 그렇다면 대만에 새로 들어가는 한국 브랜드도 "대만 외식이 잘 된다"는 기사만 보고 들어가면 안 됩니다. 누구의 손님을 가져올 것인지, 그 손님이 지금 어느 가격대에서 빠져나오고 있는지를 먼저 봐야 합니다.</p></div>
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>대만 외식 시장은 전체가 커지지 않고, <strong>손님이 작은 식당에서 큰 회사로 옮겨 가고</strong> 있습니다. 그렇다면 대만에 새로 들어가는 한국 브랜드도 "대만 외식이 잘 된다"는 기사만 보고 들어가면 안 됩니다. 누구의 손님을 가져올 것인지, 그 손님이 지금 어느 가격대에서 빠져나오고 있는지를 먼저 봐야 합니다.</p></div>
 
 ## 3. 대만 외식 시장 양극화, 어느 가격대가 사라지나
 
@@ -91,7 +91,7 @@ keywords: ["대만 외식 시장", "대만 프랜차이즈", "대만 진출", "�
 
 <p style="font-size:0.8125rem;color:#8a8079;margin-top:-0.5rem">출처: 대만 연합보 데일리뷰 순위(2026년 7월 21일). 언급량은 긍정·부정을 가리지 않은 숫자</p>
 
-이 중 두 곳을 가격으로 보면 앞에서 본 양극화와 정확히 겹칩니다.
+이 중 두 곳은 가격대가 양극화의 양 끝에 있습니다.
 
 <div><table style="display:table;width:100%;table-layout:auto;border-collapse:collapse;font-size:0.875rem;margin:0 0 1.25rem"><thead><tr><th style="text-align:left;padding:8px 6px;border-bottom:2px solid #2B2622;font-weight:800;white-space:normal;word-break:keep-all">구분</th><th style="text-align:left;padding:8px 6px;border-bottom:2px solid #2B2622;font-weight:800;white-space:normal;word-break:keep-all">컴포즈커피</th><th style="text-align:left;padding:8px 6px;border-bottom:2px solid #2B2622;font-weight:800;white-space:normal;word-break:keep-all">스탠다드브레드</th></tr></thead><tbody><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">대만 첫 매장</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">2026년 3월 30일, 타이베이 난징푸싱역 근처 골목</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">2026년 5월 29일, 타이베이 신이 지역 백화점 지하 2층</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">가격</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">아이스 아메리카노 중간 크기 개점가 45대만달러(약 1,800원)</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">프렌치토스트 280에서 399대만달러(약 1만 1천에서 1만 6천 원)</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">매장 방식</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">약 12평, 좌석 없음, 무인 주문기, 직원 2에서 3명</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">온라인 예약을 30일 전에 열고 첫 회차 매진, 현장 대기 좌석 소수</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">대만 운영</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">대만 밀크티 체인 밀크샤가 들여옴</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">기사에 나오지 않음</td></tr></tbody></table></div>
 
@@ -109,7 +109,7 @@ keywords: ["대만 외식 시장", "대만 프랜차이즈", "대만 진출", "�
 
 **스탠다드브레드는 가격만 보면 사라지는 가운데 구간에 있습니다.** 그런데도 예약이 먼저 찼습니다. 서울 성수동에서 줄 서던 가게라는 이야기, 30분마다 새로 굽는 빵, 손님이 몰리는 백화점 지하 식당가라는 자리가 "이 돈을 쓸 이유"를 만들어 줬습니다. 린강위가 말한 "값어치"가 가격표 밖에서 채워진 경우입니다.
 
-<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>두 브랜드를 같이 보면 기준은 가격대 자체가 아니라 <strong>"왜 굳이 여기서"에 답할 수 있느냐</strong>라고 봅니다. 컴포즈커피는 "편의점만큼 싸고 빠르다"로 답했고, 스탠다드브레드는 "서울에서 줄 서던 그 빵을 여기서"로 답했습니다.</p><p>반대로 한국에서 무난하게 잘 되던 1만 원대 식사 브랜드가 대만에 같은 모습 그대로 들어가면, 대만의 대형 체인과 편의점 도시락 사이에 끼기 쉽습니다. 데일리뷰 순위 기사 제목이 "해외 안 나가고 줄 서기"였던 것도 눈여겨볼 만합니다. 한국에서 이미 알려진 가게라는 점이 대만 매장의 줄을 만든 것으로 보입니다.</p></div>
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>두 브랜드를 같이 보면 기준은 가격대 자체가 아니라 <strong>"왜 굳이 여기서"에 답할 수 있느냐</strong>라고 봅니다. 컴포즈커피는 "편의점만큼 싸고 빠르다"로 답했고, 스탠다드브레드는 "서울에서 줄 서던 그 빵을 여기서"로 답했습니다.</p><p>반대로 한국에서 무난하게 잘 되던 1만 원대 식사 브랜드가 대만에 같은 모습 그대로 들어가면, 대만의 대형 체인과 편의점 도시락 사이에 끼기 쉽습니다. 데일리뷰 순위 기사 제목은 "해외 안 나가고 줄 서기"였습니다. 한국에서 이미 알려진 가게라는 점이 대만 매장의 줄을 만든 것으로 보입니다.</p></div>
 
 ## 5. 한국 외식 브랜드가 대만에 들어가는 방식
 
@@ -125,11 +125,11 @@ keywords: ["대만 외식 시장", "대만 프랜차이즈", "대만 진출", "�
 
 ![대만에 외식 매장을 열기 전 답할 질문 3가지, 대만 가격대 어디에 서는가, 왜 굳이 여기서에 한 줄로 답할 수 있는가, 대만 사람이 우리 이름을 이미 아는가](/columns/tw-dining-questions.gif)
 
-<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>두 번째 길은 대만 매장이 생기기 전에도 시작할 수 있다는 점이 크다고 봅니다. 대만 사람이 한국 여행에서 우리 가게를 먼저 경험하고, 그 경험이 대만 SNS에 남아 있으면 나중에 대만 파트너를 찾을 때도 설명할 근거가 생깁니다. 큰돈을 들여 대만 매장을 열기 전에, 대만 손님이 우리 가게를 어떻게 받아들이는지부터 확인해 보는 순서가 덜 위험합니다.</p></div>
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>두 번째 길은 대만 매장이 생기기 전에도 시작할 수 있다는 점이 크다고 봅니다. 대만 사람이 한국 여행에서 우리 가게를 먼저 경험하고, 그 경험이 대만 SNS에 남아 있으면 나중에 대만 파트너를 찾을 때도 설명할 근거가 생깁니다. 큰돈을 들여 대만 매장을 열기 전에, 대만 손님이 우리 가게를 어떻게 받아들이는지부터 확인하시길 권합니다.</p></div>
 
 ## 6. 결론
 
-- 대만 외식 시장은 커지기보다 손님이 옮겨 가는 시장입니다. 2026년 11월 왕품과 상빈은 매출 신기록을 냈지만, 10월 대만 일반 식당 매출은 0.7% 줄었습니다.
+- 대만 외식 시장은 커지지 않고 손님이 옮겨 가고 있습니다. 2026년 11월 왕품과 상빈은 매출 신기록을 냈지만, 10월 대만 일반 식당 매출은 0.7% 줄었습니다.
 - 한 끼 약 8천에서 1만 6천 원 구간이 가장 밀리고 있습니다. 손님은 아주 싸고 빠른 곳, 아니면 돈을 쓸 이유가 분명한 곳으로 갑니다.
 - 2026년 대만에서 화제가 된 한국 외식 브랜드는 이 두 끝에 섰습니다. 컴포즈커피는 편의점 가격과 속도로, 스탠다드브레드는 "서울에서 줄 서던 그 가게"라는 이유로 자리를 잡았습니다.
 - 대만 진출을 고민한다면 가게를 열기 전에 세 가지를 먼저 확인해 보세요. 대만 가격대에서 우리가 설 자리, "왜 굳이 여기서"에 대한 한 줄 답, 그리고 대만 사람이 이미 우리 이름을 아는지입니다.
