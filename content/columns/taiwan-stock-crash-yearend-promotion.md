@@ -11,7 +11,7 @@ related: ["knock-taiwan-popup-case", "mucent-taiwan-three-stores", "coupang-taiw
 ---
 
 
-대만 증시가 12월 둘째 주 **한 주에만 10% 넘게** 떨어졌습니다. 대만 대형 백화점의 11월 매출은 전년보다 10% 가까이 줄었고, 1위 백화점 신광미쓰코시는 **1억 대만달러(약 40억 원)** 규모의 회원 할인권을 꺼냈습니다. 그런데 대만 커뮤니티가 먼저 읽은 것은 금액이 아니라 조건이었습니다.
+대만 증시가 12월 둘째 주 **한 주에만 10% 넘게** 떨어졌습니다. 대만 대형 백화점의 11월 매출은 전년보다 10% 가까이 줄었고, 1위 백화점 신광미쓰코시는 **1억 대만달러(약 40억 원)** 규모의 회원 할인권을 꺼냈습니다. 대만 주식 게시판은 할인 금액보다 "5,000대만달러 이상 구매" 조건을 먼저 짚었습니다.
 
 **3줄 요약**
 
@@ -78,7 +78,7 @@ related: ["knock-taiwan-popup-case", "mucent-taiwan-three-stores", "coupang-taiw
 
 같은 글에는 "고급 식당은 여전히 꽉 찬다"는 반대 댓글도 있었습니다. 그리고 이곳은 투자자들이 모이는 게시판이라, 이 댓글들을 대만 소비자 전체의 생각으로 볼 수는 없습니다. 다만 증시로 손해를 본 사람들이 혜택을 어떻게 읽는지는 분명히 보여 줍니다.
 
-<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>지갑이 얇아진 사람에게 "5,000 이상 사면"은 혜택이 아니라 <strong>넘어야 할 문턱</strong>으로 읽힙니다. 1,000대만달러를 준다는 말보다 5,000대만달러를 써야 한다는 말이 더 크게 들리는 것입니다.</p><p>이런 분위기에서는 소비자가 계산해 보고 실망하기 전에, <strong>실제로 얼마를 아끼는지를 먼저 한 줄로 보여 주는 쪽</strong>이 낫습니다.</p></div>
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>지갑이 얇아진 사람에게 "5,000 이상 사면"은 혜택이 아니라 <strong>넘어야 할 문턱</strong>으로 읽힙니다. 1,000대만달러를 준다는 말보다 5,000대만달러를 써야 한다는 말이 더 크게 들리는 것입니다.</p><p>이런 분위기에서는 소비자가 계산해 보고 실망하기 전에, <strong>실제로 얼마를 아끼는지를 먼저 한 줄로 보여 주시길</strong> 권합니다.</p></div>
 
 ## 4. 같은 시기, 손실을 인증하면 더 깎아 준 온라인몰
 
@@ -94,11 +94,11 @@ related: ["knock-taiwan-popup-case", "mucent-taiwan-three-stores", "coupang-taiw
 
 ## 5. 한국 브랜드가 대만 연말 혜택을 짤 때 볼 것
 
-두 행사를 나란히 놓으면 차이가 보입니다. 백화점은 큰 금액을 내걸고 문턱을 높였고, 온라인몰은 작은 할인에 지금의 기분을 담았습니다. 대만 연말 혜택을 준비하는 한국 브랜드라면 할인 폭을 정하기 전에 아래를 먼저 확인해 보시길 권합니다.
+백화점은 큰 금액을 내걸고 문턱을 높였고, 온라인몰은 작은 할인에 지금의 기분을 담았습니다. 대만 연말 혜택을 준비하는 한국 브랜드라면 할인 폭을 정하기 전에 아래를 먼저 확인해 보시길 권합니다.
 
 <div><table style="display:table;width:100%;table-layout:auto;border-collapse:collapse;font-size:0.875rem;margin:0 0 1.25rem"><thead><tr><th style="text-align:left;padding:8px 6px;border-bottom:2px solid #2B2622;font-weight:800;white-space:normal;word-break:keep-all">점검 질문</th><th style="text-align:left;padding:8px 6px;border-bottom:2px solid #2B2622;font-weight:800;white-space:normal;word-break:keep-all">확인하는 방법</th></tr></thead><tbody><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">최소 결제 금액이 문턱으로 읽히지 않나</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">우리 제품 평균 결제액과 혜택 조건 금액을 나란히 놓고 비교</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">실제로 아끼는 금액이 한 줄로 보이나</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">"○○ 할인권" 대신 "○○대만달러 아낌"처럼 결과로 적었는지 점검</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">왜 지금 사야 하는지 이유가 있나</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">기한, 수량, 연말 선물처럼 날짜와 연결된 이유가 있는지 확인</td></tr><tr><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">어느 매장에서 팔 것인가</td><td style="text-align:left;padding:8px 6px;border-bottom:1px solid #ddd3c4;vertical-align:top;word-break:keep-all">11월 실적이 버틴 드럭스토어와 백화점 화장품 매장을 따로 검토</td></tr></tbody></table></div>
 
-<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>대만에서 아직 이름이 알려지지 않은 한국 브랜드라면 할인보다 먼저 필요한 것이 있다고 봅니다. 손님이 따져 보는 시기에는 <strong>모르는 브랜드의 할인권보다 대만 사람이 직접 써 본 후기</strong>가 먼저 읽히기 때문입니다.</p><p>그래서 이번 연말은 큰 할인을 거는 시기라기보다, 대만 소비자의 반응을 작게 먼저 확인해 두고 다음 성수기를 준비하는 시기로 쓰는 편이 낫다고 생각합니다.</p></div>
+<div class="pb-insight"><p class="pb-insight-label">강대표의 해석</p><p>대만에서 아직 이름이 알려지지 않은 한국 브랜드라면 할인보다 대만 사람의 후기가 먼저입니다. 손님이 따져 보는 시기에는 <strong>모르는 브랜드의 할인권보다 대만 사람이 직접 써 본 후기</strong>가 먼저 읽힙니다.</p><p>이번 연말에는 큰 할인보다 대만 소비자의 반응을 작게 먼저 확인해 두고, 다음 성수기를 준비하시길 권합니다.</p></div>
 
 ## 6. 결론
 
